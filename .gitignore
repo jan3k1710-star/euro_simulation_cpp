@@ -1,0 +1,13 @@
+# Surowe i pośrednie dane
+Europe.tsv
+Europe_elo_cleaned.csv
+results.csv
+shootouts.csv
+
+# Śmieci z Pythona i kompilacji C++ 
+__pycache__/
+*.exe
+*.o
+*.out
+build/
+.vscode/

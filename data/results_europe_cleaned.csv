@@ -1,0 +1,1631 @@
+date;home_team;away_team;home_score;away_score;tournament;country;weight
+2021-03-24;KO;LT;4;0;Friendly;Kosovo;0.1384
+2021-03-24;PT;AZ;1;0;FIFA World Cup qualification;Italy;0.2767
+2021-03-24;RS;IE;3;2;FIFA World Cup qualification;Serbia;0.2767
+2021-03-24;FR;UA;1;1;FIFA World Cup qualification;France;0.2767
+2021-03-24;FI;BA;2;2;FIFA World Cup qualification;Finland;0.2767
+2021-03-24;BE;WA;3;1;FIFA World Cup qualification;Belgium;0.2767
+2021-03-24;EE;CZ;2;6;FIFA World Cup qualification;Poland;0.2767
+2021-03-24;TR;NL;4;2;FIFA World Cup qualification;Turkey;0.2767
+2021-03-24;GI;NO;0;3;FIFA World Cup qualification;Gibraltar;0.2767
+2021-03-24;LV;ME;1;2;FIFA World Cup qualification;Latvia;0.2767
+2021-03-24;MT;RU;1;3;FIFA World Cup qualification;Malta;0.2767
+2021-03-24;SI;HR;1;0;FIFA World Cup qualification;Slovenia;0.2767
+2021-03-24;CY;SK;0;0;FIFA World Cup qualification;Cyprus;0.2767
+2021-03-25;ES;GR;1;1;FIFA World Cup qualification;Spain;0.277
+2021-03-25;SE;GE;1;0;FIFA World Cup qualification;Sweden;0.277
+2021-03-25;BG;CH;1;3;FIFA World Cup qualification;Bulgaria;0.277
+2021-03-25;IT;EI;2;0;FIFA World Cup qualification;Italy;0.277
+2021-03-25;SQ;AT;2;2;FIFA World Cup qualification;Scotland;0.277
+2021-03-25;MD;FO;1;1;FIFA World Cup qualification;Moldova;0.277
+2021-03-25;EN;SM;5;0;FIFA World Cup qualification;England;0.277
+2021-03-25;AD;AL;0;1;FIFA World Cup qualification;Andorra;0.277
+2021-03-25;HU;PL;3;3;FIFA World Cup qualification;Hungary;0.277
+2021-03-25;DE;IS;3;0;FIFA World Cup qualification;Germany;0.277
+2021-03-25;LI;AM;0;1;FIFA World Cup qualification;Liechtenstein;0.277
+2021-03-25;RO;NM;3;2;FIFA World Cup qualification;Romania;0.277
+2021-03-27;IE;LU;0;1;FIFA World Cup qualification;Republic of Ireland;0.2775
+2021-03-27;RS;PT;2;2;FIFA World Cup qualification;Serbia;0.2775
+2021-03-27;BY;EE;4;2;FIFA World Cup qualification;Belarus;0.2775
+2021-03-27;CZ;BE;1;1;FIFA World Cup qualification;Czech Republic;0.2775
+2021-03-27;ME;GI;4;1;FIFA World Cup qualification;Montenegro;0.2775
+2021-03-27;NL;LV;2;0;FIFA World Cup qualification;Netherlands;0.2775
+2021-03-27;NO;TR;0;3;FIFA World Cup qualification;Spain;0.2775
+2021-03-27;RU;SI;2;1;FIFA World Cup qualification;Russia;0.2775
+2021-03-27;HR;CY;1;0;FIFA World Cup qualification;Croatia;0.2775
+2021-03-27;SK;MT;2;2;FIFA World Cup qualification;Slovakia;0.2775
+2021-03-28;GE;ES;1;2;FIFA World Cup qualification;Georgia;0.2778
+2021-03-28;KO;SE;0;3;FIFA World Cup qualification;Kosovo;0.2778
+2021-03-28;CH;LT;1;0;FIFA World Cup qualification;Switzerland;0.2778
+2021-03-28;BG;IT;0;2;FIFA World Cup qualification;Bulgaria;0.2778
+2021-03-28;KZ;FR;0;2;FIFA World Cup qualification;Kazakhstan;0.2778
+2021-03-28;UA;FI;1;1;FIFA World Cup qualification;Ukraine;0.2778
+2021-03-28;DK;MD;8;0;FIFA World Cup qualification;Denmark;0.2778
+2021-03-28;AT;FO;3;1;FIFA World Cup qualification;Austria;0.2778
+2021-03-28;AL;EN;0;2;FIFA World Cup qualification;Albania;0.2778
+2021-03-28;PL;AD;3;0;FIFA World Cup qualification;Poland;0.2778
+2021-03-28;SM;HU;0;3;FIFA World Cup qualification;San Marino;0.2778
+2021-03-28;AM;IS;2;0;FIFA World Cup qualification;Armenia;0.2778
+2021-03-28;NM;LI;5;0;FIFA World Cup qualification;North Macedonia;0.2778
+2021-03-28;RO;DE;0;1;FIFA World Cup qualification;Romania;0.2778
+2021-03-30;AZ;RS;1;2;FIFA World Cup qualification;Azerbaijan;0.2783
+2021-03-30;LU;PT;1;3;FIFA World Cup qualification;Luxembourg;0.2783
+2021-03-30;WA;CZ;1;0;FIFA World Cup qualification;Wales;0.2783
+2021-03-30;BE;BY;8;0;FIFA World Cup qualification;Belgium;0.2783
+2021-03-30;GI;NL;0;7;FIFA World Cup qualification;Gibraltar;0.2783
+2021-03-30;ME;NO;0;1;FIFA World Cup qualification;Montenegro;0.2783
+2021-03-30;TR;LV;3;3;FIFA World Cup qualification;Turkey;0.2783
+2021-03-30;CY;SI;1;0;FIFA World Cup qualification;Cyprus;0.2783
+2021-03-30;HR;MT;3;0;FIFA World Cup qualification;Croatia;0.2783
+2021-03-30;SK;RU;2;1;FIFA World Cup qualification;Slovakia;0.2783
+2021-03-31;SE;EE;1;0;Friendly;Sweden;0.1393
+2021-03-31;CH;FI;3;2;Friendly;Switzerland;0.1393
+2021-03-31;ES;KO;3;1;FIFA World Cup qualification;Spain;0.2786
+2021-03-31;GR;GE;1;1;FIFA World Cup qualification;Greece;0.2786
+2021-03-31;EI;BG;0;0;FIFA World Cup qualification;Northern Ireland;0.2786
+2021-03-31;LT;IT;0;2;FIFA World Cup qualification;Lithuania;0.2786
+2021-03-31;BA;FR;0;1;FIFA World Cup qualification;Bosnia and Herzegovina;0.2786
+2021-03-31;UA;KZ;1;1;FIFA World Cup qualification;Ukraine;0.2786
+2021-03-31;SQ;FO;4;0;FIFA World Cup qualification;Scotland;0.2786
+2021-03-31;AT;DK;0;4;FIFA World Cup qualification;Austria;0.2786
+2021-03-31;EN;PL;2;1;FIFA World Cup qualification;England;0.2786
+2021-03-31;AD;HU;1;4;FIFA World Cup qualification;Andorra;0.2786
+2021-03-31;SM;AL;0;2;FIFA World Cup qualification;San Marino;0.2786
+2021-03-31;AM;RO;3;2;FIFA World Cup qualification;Armenia;0.2786
+2021-03-31;DE;NM;1;2;FIFA World Cup qualification;Germany;0.2786
+2021-03-31;LI;IS;1;4;FIFA World Cup qualification;Liechtenstein;0.2786
+2021-05-27;TR;AZ;2;1;Friendly;Turkey;0.1471
+2021-05-28;IT;SM;7;0;Friendly;Italy;0.1473
+2021-05-29;SE;FI;2;0;Friendly;Sweden;0.1474
+2021-05-30;MT;EI;0;3;Friendly;Austria;0.1475
+2021-06-01;HR;AM;1;1;Friendly;Croatia;0.1478
+2021-06-01;KO;SM;4;1;Friendly;Kosovo;0.1478
+2021-06-01;NM;SI;1;1;Friendly;North Macedonia;0.1478
+2021-06-01;PL;RU;1;1;Friendly;Poland;0.1478
+2021-06-01;SK;BG;1;1;Friendly;Austria;0.1478
+2021-06-01;LT;EE;0;1;Baltic Cup;Lithuania;0.1774
+2021-06-02;BY;AZ;1;2;Friendly;Belarus;0.148
+2021-06-02;BA;ME;0;0;Friendly;Bosnia and Herzegovina;0.148
+2021-06-02;EN;AT;1;0;Friendly;England;0.148
+2021-06-02;FR;WA;3;0;Friendly;France;0.148
+2021-06-02;DE;DK;1;1;Friendly;Austria;0.148
+2021-06-02;NL;SQ;2;2;Friendly;Portugal;0.148
+2021-06-02;NO;LU;1;0;Friendly;Spain;0.148
+2021-06-02;RO;GE;1;2;Friendly;Romania;0.148
+2021-06-03;AD;IE;1;4;Friendly;Andorra;0.1481
+2021-06-03;BE;GR;1;1;Friendly;Belgium;0.1481
+2021-06-03;CH;LI;7;0;Friendly;Switzerland;0.1481
+2021-06-03;TR;MD;2;0;Friendly;Germany;0.1481
+2021-06-03;UA;EI;1;0;Friendly;Ukraine;0.1481
+2021-06-04;FO;IS;0;1;Friendly;Faroe Islands;0.1483
+2021-06-04;FI;EE;0;1;Friendly;Finland;0.1483
+2021-06-04;HU;CY;1;0;Friendly;Hungary;0.1483
+2021-06-04;IT;CZ;4;0;Friendly;Italy;0.1483
+2021-06-04;KO;MT;2;1;Friendly;Austria;0.1483
+2021-06-04;NM;KZ;4;0;Friendly;North Macedonia;0.1483
+2021-06-04;SI;GI;6;0;Friendly;Slovenia;0.1483
+2021-06-04;ES;PT;0;0;Friendly;Spain;0.1483
+2021-06-04;LV;LT;3;1;Baltic Cup;Latvia;0.1779
+2021-06-05;RU;BG;1;0;Friendly;Russia;0.1484
+2021-06-05;SE;AM;3;1;Friendly;Sweden;0.1484
+2021-06-05;WA;AL;0;0;Friendly;Wales;0.1484
+2021-06-06;AT;SK;0;0;Friendly;Austria;0.1485
+2021-06-06;BE;HR;1;0;Friendly;Belgium;0.1485
+2021-06-06;DK;BA;2;0;Friendly;Denmark;0.1485
+2021-06-06;EN;RO;1;0;Friendly;England;0.1485
+2021-06-06;LU;SQ;0;1;Friendly;Luxembourg;0.1485
+2021-06-06;MD;AZ;1;0;Friendly;Moldova;0.1485
+2021-06-06;NL;GE;3;0;Friendly;Netherlands;0.1485
+2021-06-06;NO;GR;1;2;Friendly;Spain;0.1485
+2021-06-07;AD;GI;0;0;Friendly;Andorra;0.1487
+2021-06-07;FO;LI;5;1;Friendly;Faroe Islands;0.1487
+2021-06-07;DE;LV;7;1;Friendly;Germany;0.1487
+2021-06-07;UA;CY;4;0;Friendly;Ukraine;0.1487
+2021-06-08;CZ;AL;3;1;Friendly;Czech Republic;0.1488
+2021-06-08;FR;BG;3;0;Friendly;France;0.1488
+2021-06-08;HU;IE;0;0;Friendly;Hungary;0.1488
+2021-06-08;PL;IS;2;2;Friendly;Poland;0.1488
+2021-06-08;ES;LT;4;0;Friendly;Spain;0.1488
+2021-06-10;EE;LV;2;1;Baltic Cup;Estonia;0.1789
+2021-06-11;IT;TR;3;0;UEFA Euro;Italy;0.4478
+2021-06-12;WA;CH;1;1;UEFA Euro;Wales;0.4482
+2021-06-12;DK;FI;0;1;UEFA Euro;Denmark;0.4482
+2021-06-12;RU;BE;0;3;UEFA Euro;Russia;0.4482
+2021-06-13;AT;NM;3;1;UEFA Euro;Romania;0.4486
+2021-06-13;NL;UA;3;2;UEFA Euro;Netherlands;0.4486
+2021-06-13;EN;HR;1;0;UEFA Euro;England;0.4486
+2021-06-14;SQ;CZ;0;2;UEFA Euro;Scotland;0.449
+2021-06-14;PL;SK;1;2;UEFA Euro;Russia;0.449
+2021-06-14;ES;SE;0;0;UEFA Euro;Spain;0.449
+2021-06-15;HU;PT;0;3;UEFA Euro;Hungary;0.4495
+2021-06-15;DE;FR;0;1;UEFA Euro;Germany;0.4495
+2021-06-16;TR;WA;0;2;UEFA Euro;Azerbaijan;0.4499
+2021-06-16;IT;CH;3;0;UEFA Euro;Italy;0.4499
+2021-06-16;RU;FI;1;0;UEFA Euro;Russia;0.4499
+2021-06-17;DK;BE;1;2;UEFA Euro;Denmark;0.4503
+2021-06-17;UA;NM;2;1;UEFA Euro;Romania;0.4503
+2021-06-17;NL;AT;2;0;UEFA Euro;Netherlands;0.4503
+2021-06-18;HR;CZ;1;1;UEFA Euro;Scotland;0.4508
+2021-06-18;EN;SQ;0;0;UEFA Euro;England;0.4508
+2021-06-18;SE;SK;1;0;UEFA Euro;Russia;0.4508
+2021-06-19;ES;PL;1;1;UEFA Euro;Spain;0.4512
+2021-06-19;HU;FR;1;1;UEFA Euro;Hungary;0.4512
+2021-06-19;DE;PT;4;2;UEFA Euro;Germany;0.4512
+2021-06-20;IT;WA;1;0;UEFA Euro;Italy;0.4516
+2021-06-20;CH;TR;3;1;UEFA Euro;Azerbaijan;0.4516
+2021-06-21;DK;RU;4;1;UEFA Euro;Denmark;0.4521
+2021-06-21;FI;BE;0;2;UEFA Euro;Russia;0.4521
+2021-06-21;NL;NM;3;0;UEFA Euro;Netherlands;0.4521
+2021-06-21;UA;AT;0;1;UEFA Euro;Romania;0.4521
+2021-06-22;SQ;HR;1;3;UEFA Euro;Scotland;0.4525
+2021-06-22;EN;CZ;1;0;UEFA Euro;England;0.4525
+2021-06-23;ES;SK;5;0;UEFA Euro;Spain;0.4529
+2021-06-23;SE;PL;3;2;UEFA Euro;Russia;0.4529
+2021-06-23;DE;HU;2;2;UEFA Euro;Germany;0.4529
+2021-06-23;PT;FR;2;2;UEFA Euro;Hungary;0.4529
+2021-06-26;IT;AT;2;1;UEFA Euro;England;0.4542
+2021-06-26;WA;DK;0;4;UEFA Euro;Netherlands;0.4542
+2021-06-27;NL;CZ;0;2;UEFA Euro;Hungary;0.4547
+2021-06-27;BE;PT;1;0;UEFA Euro;Spain;0.4547
+2021-06-28;HR;ES;3;5;UEFA Euro;Denmark;0.4551
+2021-06-28;FR;CH;3;3;UEFA Euro;Romania;0.4551
+2021-06-29;EN;DE;2;0;UEFA Euro;England;0.4555
+2021-06-29;SE;UA;1;2;UEFA Euro;Scotland;0.4555
+2021-07-02;CH;ES;1;1;UEFA Euro;Russia;0.4569
+2021-07-02;BE;IT;1;2;UEFA Euro;Germany;0.4569
+2021-07-03;CZ;DK;1;2;UEFA Euro;Azerbaijan;0.4573
+2021-07-03;UA;EN;0;4;UEFA Euro;Italy;0.4573
+2021-07-06;IT;ES;1;1;UEFA Euro;England;0.4586
+2021-07-07;EN;DK;2;1;UEFA Euro;England;0.4591
+2021-07-11;EN;IT;1;1;UEFA Euro;England;0.4608
+2021-09-01;FI;WA;0;0;Friendly;Finland;0.1615
+2021-09-01;CH;GR;2;1;Friendly;Switzerland;0.1615
+2021-09-01;PT;IE;2;1;FIFA World Cup qualification;Portugal;0.3229
+2021-09-01;LU;AZ;2;1;FIFA World Cup qualification;Luxembourg;0.3229
+2021-09-01;KZ;UA;2;2;FIFA World Cup qualification;Kazakhstan;0.3229
+2021-09-01;FR;BA;1;1;FIFA World Cup qualification;France;0.3229
+2021-09-01;DK;SQ;2;0;FIFA World Cup qualification;Denmark;0.3229
+2021-09-01;MD;AT;0;2;FIFA World Cup qualification;Moldova;0.3229
+2021-09-01;NO;NL;1;1;FIFA World Cup qualification;Norway;0.3229
+2021-09-01;LV;GI;3;1;FIFA World Cup qualification;Latvia;0.3229
+2021-09-01;TR;ME;2;2;FIFA World Cup qualification;Turkey;0.3229
+2021-09-01;MT;CY;3;0;FIFA World Cup qualification;Malta;0.3229
+2021-09-01;SI;SK;1;1;FIFA World Cup qualification;Slovenia;0.3229
+2021-09-01;RU;HR;0;0;FIFA World Cup qualification;Russia;0.3229
+2021-09-02;GE;KO;0;1;FIFA World Cup qualification;Georgia;0.3232
+2021-09-02;SE;ES;2;1;FIFA World Cup qualification;Sweden;0.3232
+2021-09-02;IT;BG;1;1;FIFA World Cup qualification;Italy;0.3232
+2021-09-02;LT;EI;1;4;FIFA World Cup qualification;Lithuania;0.3232
+2021-09-02;CZ;BY;1;0;FIFA World Cup qualification;Czech Republic;0.3232
+2021-09-02;EE;BE;2;5;FIFA World Cup qualification;Estonia;0.3232
+2021-09-02;AD;SM;2;0;FIFA World Cup qualification;Andorra;0.3232
+2021-09-02;HU;EN;0;4;FIFA World Cup qualification;Hungary;0.3232
+2021-09-02;PL;AL;4;1;FIFA World Cup qualification;Poland;0.3232
+2021-09-02;IS;RO;0;2;FIFA World Cup qualification;Iceland;0.3232
+2021-09-02;LI;DE;0;2;FIFA World Cup qualification;Switzerland;0.3232
+2021-09-02;NM;AM;0;0;FIFA World Cup qualification;North Macedonia;0.3232
+2021-09-04;IE;AZ;1;1;FIFA World Cup qualification;Republic of Ireland;0.3238
+2021-09-04;RS;LU;4;1;FIFA World Cup qualification;Serbia;0.3238
+2021-09-04;FI;KZ;1;0;FIFA World Cup qualification;Finland;0.3238
+2021-09-04;UA;FR;1;1;FIFA World Cup qualification;Ukraine;0.3238
+2021-09-04;FO;DK;0;1;FIFA World Cup qualification;Faroe Islands;0.3238
+2021-09-04;SQ;MD;1;0;FIFA World Cup qualification;Scotland;0.3238
+2021-09-04;LV;NO;0;2;FIFA World Cup qualification;Latvia;0.3238
+2021-09-04;GI;TR;0;3;FIFA World Cup qualification;Gibraltar;0.3238
+2021-09-04;NL;ME;4;0;FIFA World Cup qualification;Netherlands;0.3238
+2021-09-04;SI;MT;1;0;FIFA World Cup qualification;Slovenia;0.3238
+2021-09-04;CY;RU;0;2;FIFA World Cup qualification;Cyprus;0.3238
+2021-09-04;SK;HR;0;1;FIFA World Cup qualification;Slovakia;0.3238
+2021-09-05;EE;EI;0;1;Friendly;Estonia;0.1621
+2021-09-05;KO;GR;1;1;FIFA World Cup qualification;Kosovo;0.3241
+2021-09-05;ES;GE;4;0;FIFA World Cup qualification;Spain;0.3241
+2021-09-05;BG;LT;1;0;FIFA World Cup qualification;Bulgaria;0.3241
+2021-09-05;CH;IT;0;0;FIFA World Cup qualification;Switzerland;0.3241
+2021-09-05;BY;WA;2;3;FIFA World Cup qualification;Russia;0.3241
+2021-09-05;BE;CZ;3;0;FIFA World Cup qualification;Belgium;0.3241
+2021-09-05;EN;AD;4;0;FIFA World Cup qualification;England;0.3241
+2021-09-05;AL;HU;1;0;FIFA World Cup qualification;Albania;0.3241
+2021-09-05;SM;PL;1;7;FIFA World Cup qualification;San Marino;0.3241
+2021-09-05;IS;NM;2;2;FIFA World Cup qualification;Iceland;0.3241
+2021-09-05;DE;AM;6;0;FIFA World Cup qualification;Germany;0.3241
+2021-09-05;RO;LI;2;0;FIFA World Cup qualification;Romania;0.3241
+2021-09-07;IE;RS;1;1;FIFA World Cup qualification;Republic of Ireland;0.3248
+2021-09-07;AZ;PT;0;3;FIFA World Cup qualification;Azerbaijan;0.3248
+2021-09-07;BA;KZ;2;2;FIFA World Cup qualification;Bosnia and Herzegovina;0.3248
+2021-09-07;FR;FI;2;0;FIFA World Cup qualification;France;0.3248
+2021-09-07;FO;MD;2;1;FIFA World Cup qualification;Faroe Islands;0.3248
+2021-09-07;AT;SQ;0;1;FIFA World Cup qualification;Austria;0.3248
+2021-09-07;ME;LV;0;0;FIFA World Cup qualification;Montenegro;0.3248
+2021-09-07;NL;TR;6;1;FIFA World Cup qualification;Netherlands;0.3248
+2021-09-07;NO;GI;5;1;FIFA World Cup qualification;Norway;0.3248
+2021-09-07;HR;SI;3;0;FIFA World Cup qualification;Croatia;0.3248
+2021-09-07;SK;CY;2;0;FIFA World Cup qualification;Slovakia;0.3248
+2021-09-07;RU;MT;2;0;FIFA World Cup qualification;Russia;0.3248
+2021-09-08;BG;GE;4;1;Friendly;Bulgaria;0.1625
+2021-09-08;CZ;UA;1;1;Friendly;Czech Republic;0.1625
+2021-09-08;KO;ES;0;2;FIFA World Cup qualification;Kosovo;0.3251
+2021-09-08;GR;SE;2;1;FIFA World Cup qualification;Greece;0.3251
+2021-09-08;EI;CH;0;0;FIFA World Cup qualification;Northern Ireland;0.3251
+2021-09-08;IT;LT;5;0;FIFA World Cup qualification;Italy;0.3251
+2021-09-08;WA;EE;0;0;FIFA World Cup qualification;Wales;0.3251
+2021-09-08;BY;BE;0;1;FIFA World Cup qualification;Russia;0.3251
+2021-09-08;AL;SM;5;0;FIFA World Cup qualification;Albania;0.3251
+2021-09-08;HU;AD;2;1;FIFA World Cup qualification;Hungary;0.3251
+2021-09-08;PL;EN;1;1;FIFA World Cup qualification;Poland;0.3251
+2021-09-08;IS;DE;0;4;FIFA World Cup qualification;Iceland;0.3251
+2021-09-08;AM;LI;1;1;FIFA World Cup qualification;Armenia;0.3251
+2021-09-08;NM;RO;0;0;FIFA World Cup qualification;North Macedonia;0.3251
+2021-10-06;IT;ES;1;2;UEFA Nations League;Italy;0.2504
+2021-10-07;BE;FR;2;3;UEFA Nations League;Italy;0.2507
+2021-10-08;CZ;WA;2;2;FIFA World Cup qualification;Czech Republic;0.3346
+2021-10-08;EE;BY;2;0;FIFA World Cup qualification;Estonia;0.3346
+2021-10-08;GI;ME;0;3;FIFA World Cup qualification;Gibraltar;0.3346
+2021-10-08;LV;NL;0;1;FIFA World Cup qualification;Latvia;0.3346
+2021-10-08;TR;NO;1;1;FIFA World Cup qualification;Turkey;0.3346
+2021-10-08;MT;SI;0;4;FIFA World Cup qualification;Malta;0.3346
+2021-10-08;CY;HR;0;3;FIFA World Cup qualification;Cyprus;0.3346
+2021-10-08;RU;SK;1;0;FIFA World Cup qualification;Russia;0.3346
+2021-10-08;IS;AM;1;1;FIFA World Cup qualification;Iceland;0.3346
+2021-10-08;DE;RO;2;1;FIFA World Cup qualification;Germany;0.3346
+2021-10-08;LI;NM;0;4;FIFA World Cup qualification;Liechtenstein;0.3346
+2021-10-09;AZ;IE;0;3;FIFA World Cup qualification;Azerbaijan;0.3349
+2021-10-09;LU;RS;0;1;FIFA World Cup qualification;Luxembourg;0.3349
+2021-10-09;SE;KO;3;0;FIFA World Cup qualification;Sweden;0.3349
+2021-10-09;GE;GR;0;2;FIFA World Cup qualification;Georgia;0.3349
+2021-10-09;LT;BG;3;1;FIFA World Cup qualification;Lithuania;0.3349
+2021-10-09;CH;EI;2;0;FIFA World Cup qualification;Switzerland;0.3349
+2021-10-09;FI;UA;1;2;FIFA World Cup qualification;Finland;0.3349
+2021-10-09;KZ;BA;0;2;FIFA World Cup qualification;Kazakhstan;0.3349
+2021-10-09;FO;AT;0;2;FIFA World Cup qualification;Faroe Islands;0.3349
+2021-10-09;MD;DK;0;4;FIFA World Cup qualification;Moldova;0.3349
+2021-10-09;AD;EN;0;5;FIFA World Cup qualification;Andorra;0.3349
+2021-10-09;HU;AL;0;1;FIFA World Cup qualification;Hungary;0.3349
+2021-10-09;PL;SM;5;0;FIFA World Cup qualification;Poland;0.3349
+2021-10-10;IT;BE;2;1;UEFA Nations League;Italy;0.2514
+2021-10-10;ES;FR;1;2;UEFA Nations League;Italy;0.2514
+2021-10-11;BY;CZ;0;2;FIFA World Cup qualification;Russia;0.3355
+2021-10-11;EE;WA;0;1;FIFA World Cup qualification;Estonia;0.3355
+2021-10-11;NL;GI;6;0;FIFA World Cup qualification;Netherlands;0.3355
+2021-10-11;NO;ME;2;0;FIFA World Cup qualification;Norway;0.3355
+2021-10-11;LV;TR;1;2;FIFA World Cup qualification;Latvia;0.3355
+2021-10-11;CY;MT;2;2;FIFA World Cup qualification;Cyprus;0.3355
+2021-10-11;HR;SK;2;2;FIFA World Cup qualification;Croatia;0.3355
+2021-10-11;SI;RU;1;2;FIFA World Cup qualification;Slovenia;0.3355
+2021-10-11;IS;LI;4;0;FIFA World Cup qualification;Iceland;0.3355
+2021-10-11;NM;DE;0;4;FIFA World Cup qualification;North Macedonia;0.3355
+2021-10-11;RO;AM;1;0;FIFA World Cup qualification;Romania;0.3355
+2021-10-12;PT;LU;5;0;FIFA World Cup qualification;Portugal;0.3358
+2021-10-12;RS;AZ;3;1;FIFA World Cup qualification;Serbia;0.3358
+2021-10-12;KO;GE;1;2;FIFA World Cup qualification;Kosovo;0.3358
+2021-10-12;SE;GR;2;0;FIFA World Cup qualification;Sweden;0.3358
+2021-10-12;BG;EI;2;1;FIFA World Cup qualification;Bulgaria;0.3358
+2021-10-12;LT;CH;0;4;FIFA World Cup qualification;Lithuania;0.3358
+2021-10-12;KZ;FI;0;2;FIFA World Cup qualification;Kazakhstan;0.3358
+2021-10-12;UA;BA;1;1;FIFA World Cup qualification;Ukraine;0.3358
+2021-10-12;FO;SQ;0;1;FIFA World Cup qualification;Faroe Islands;0.3358
+2021-10-12;DK;AT;1;0;FIFA World Cup qualification;Denmark;0.3358
+2021-10-12;EN;HU;1;1;FIFA World Cup qualification;England;0.3358
+2021-10-12;AL;PL;0;1;FIFA World Cup qualification;Albania;0.3358
+2021-10-12;SM;AD;0;3;FIFA World Cup qualification;San Marino;0.3358
+2021-11-11;UA;BG;1;1;Friendly;Ukraine;0.1728
+2021-11-11;IE;PT;0;0;FIFA World Cup qualification;Republic of Ireland;0.3456
+2021-11-11;AZ;LU;1;3;FIFA World Cup qualification;Azerbaijan;0.3456
+2021-11-11;GE;SE;2;0;FIFA World Cup qualification;Georgia;0.3456
+2021-11-11;GR;ES;0;1;FIFA World Cup qualification;Greece;0.3456
+2021-11-11;RU;CY;6;0;FIFA World Cup qualification;Russia;0.3456
+2021-11-11;MT;HR;1;7;FIFA World Cup qualification;Malta;0.3456
+2021-11-11;SK;SI;2;2;FIFA World Cup qualification;Slovakia;0.3456
+2021-11-11;DE;LI;9;0;FIFA World Cup qualification;Germany;0.3456
+2021-11-11;AM;NM;0;5;FIFA World Cup qualification;Armenia;0.3456
+2021-11-11;RO;IS;0;0;FIFA World Cup qualification;Romania;0.3456
+2021-11-12;EI;LT;1;0;FIFA World Cup qualification;Northern Ireland;0.346
+2021-11-12;IT;CH;1;1;FIFA World Cup qualification;Italy;0.346
+2021-11-12;MD;SQ;0;2;FIFA World Cup qualification;Moldova;0.346
+2021-11-12;DK;FO;3;1;FIFA World Cup qualification;Denmark;0.346
+2021-11-12;EN;AL;5;0;FIFA World Cup qualification;England;0.346
+2021-11-12;AD;PL;1;4;FIFA World Cup qualification;Andorra;0.346
+2021-11-12;HU;SM;4;0;FIFA World Cup qualification;Hungary;0.346
+2021-11-13;BA;FI;1;3;FIFA World Cup qualification;Bosnia and Herzegovina;0.3463
+2021-11-13;FR;KZ;8;0;FIFA World Cup qualification;France;0.3463
+2021-11-13;WA;BY;5;1;FIFA World Cup qualification;Wales;0.3463
+2021-11-13;BE;EE;3;1;FIFA World Cup qualification;Belgium;0.3463
+2021-11-13;NO;LV;0;0;FIFA World Cup qualification;Norway;0.3463
+2021-11-13;TR;GI;6;0;FIFA World Cup qualification;Turkey;0.3463
+2021-11-13;ME;NL;2;2;FIFA World Cup qualification;Montenegro;0.3463
+2021-11-14;PT;RS;1;2;FIFA World Cup qualification;Portugal;0.3466
+2021-11-14;LU;IE;0;3;FIFA World Cup qualification;Luxembourg;0.3466
+2021-11-14;ES;SE;1;0;FIFA World Cup qualification;Spain;0.3466
+2021-11-14;GR;KO;1;1;FIFA World Cup qualification;Greece;0.3466
+2021-11-14;HR;RU;1;0;FIFA World Cup qualification;Croatia;0.3466
+2021-11-14;MT;SK;0;6;FIFA World Cup qualification;Malta;0.3466
+2021-11-14;SI;CY;2;1;FIFA World Cup qualification;Slovenia;0.3466
+2021-11-14;LI;RO;0;2;FIFA World Cup qualification;Liechtenstein;0.3466
+2021-11-14;NM;IS;3;1;FIFA World Cup qualification;North Macedonia;0.3466
+2021-11-14;AM;DE;1;4;FIFA World Cup qualification;Armenia;0.3466
+2021-11-15;EI;IT;0;0;FIFA World Cup qualification;Northern Ireland;0.347
+2021-11-15;CH;BG;4;0;FIFA World Cup qualification;Switzerland;0.347
+2021-11-15;SQ;DK;2;0;FIFA World Cup qualification;Scotland;0.347
+2021-11-15;AT;MD;4;1;FIFA World Cup qualification;Austria;0.347
+2021-11-15;AL;AD;1;0;FIFA World Cup qualification;Albania;0.347
+2021-11-15;PL;HU;1;2;FIFA World Cup qualification;Poland;0.347
+2021-11-15;SM;EN;0;10;FIFA World Cup qualification;San Marino;0.347
+2021-11-16;BA;UA;0;2;FIFA World Cup qualification;Bosnia and Herzegovina;0.3473
+2021-11-16;FI;FR;0;2;FIFA World Cup qualification;Finland;0.3473
+2021-11-16;WA;BE;1;1;FIFA World Cup qualification;Wales;0.3473
+2021-11-16;CZ;EE;2;0;FIFA World Cup qualification;Czech Republic;0.3473
+2021-11-16;GI;LV;1;3;FIFA World Cup qualification;Gibraltar;0.3473
+2021-11-16;ME;TR;1;2;FIFA World Cup qualification;Montenegro;0.3473
+2021-11-16;NL;NO;2;0;FIFA World Cup qualification;Netherlands;0.3473
+2022-03-24;IT;NM;0;1;FIFA World Cup qualification;Italy;0.3926
+2022-03-24;PT;TR;3;1;FIFA World Cup qualification;Portugal;0.3926
+2022-03-24;SE;CZ;1;0;FIFA World Cup qualification;Sweden;0.3926
+2022-03-24;WA;AT;2;1;FIFA World Cup qualification;Wales;0.3926
+2022-03-24;AM;ME;1;0;Friendly;Armenia;0.1963
+2022-03-24;HU;RS;0;1;Friendly;Hungary;0.1963
+2022-03-24;SQ;PL;1;1;Friendly;Scotland;0.1963
+2022-03-24;EE;CY;0;0;UEFA Nations League;Estonia;0.2945
+2022-03-24;MD;KZ;1;2;UEFA Nations League;Moldova;0.2945
+2022-03-25;BA;GE;0;1;Friendly;Bosnia and Herzegovina;0.1965
+2022-03-25;LU;EI;1;3;Friendly;Luxembourg;0.1965
+2022-03-25;MT;AZ;1;0;Friendly;Malta;0.1965
+2022-03-25;NO;SK;2;0;Friendly;Norway;0.1965
+2022-03-25;RO;GR;0;1;Friendly;Romania;0.1965
+2022-03-25;SM;LT;1;2;Friendly;San Marino;0.1965
+2022-03-26;HR;SI;1;1;Friendly;Qatar;0.1967
+2022-03-26;EN;CH;2;1;Friendly;England;0.1967
+2022-03-26;FI;IS;1;1;Friendly;Spain;0.1967
+2022-03-26;GI;FO;0;0;Friendly;Gibraltar;0.1967
+2022-03-26;NL;DK;4;2;Friendly;Netherlands;0.1967
+2022-03-26;IE;BE;2;2;Friendly;Republic of Ireland;0.1967
+2022-03-26;ES;AL;2;1;Friendly;Spain;0.1967
+2022-03-28;ME;GR;1;0;Friendly;Montenegro;0.1971
+2022-03-29;PL;SE;2;0;FIFA World Cup qualification;Poland;0.3945
+2022-03-29;PT;NM;2;0;FIFA World Cup qualification;Portugal;0.3945
+2022-03-29;AL;GE;0;0;Friendly;Albania;0.1973
+2022-03-29;AT;SQ;2;2;Friendly;Austria;0.1973
+2022-03-29;AZ;LV;0;1;Friendly;Malta;0.1973
+2022-03-29;BA;LU;1;0;Friendly;Bosnia and Herzegovina;0.1973
+2022-03-29;HR;BG;2;1;Friendly;Qatar;0.1973
+2022-03-29;DK;RS;3;0;Friendly;Denmark;0.1973
+2022-03-29;FO;LI;1;0;Friendly;Spain;0.1973
+2022-03-29;FI;SK;0;2;Friendly;Spain;0.1973
+2022-03-29;NL;DE;1;1;Friendly;Netherlands;0.1973
+2022-03-29;EI;HU;0;1;Friendly;Northern Ireland;0.1973
+2022-03-29;NO;AM;9;0;Friendly;Norway;0.1973
+2022-03-29;IE;LT;1;0;Friendly;Republic of Ireland;0.1973
+2022-03-29;ES;IS;5;0;Friendly;Spain;0.1973
+2022-03-29;CH;KO;1;1;Friendly;Switzerland;0.1973
+2022-03-29;TR;IT;2;3;Friendly;Turkey;0.1973
+2022-03-29;WA;CZ;1;1;Friendly;Wales;0.1973
+2022-03-29;CY;EE;2;0;UEFA Nations League;Cyprus;0.2959
+2022-03-29;KZ;MD;0;1;UEFA Nations League;Kazakhstan;0.2959
+2022-06-01;SQ;UA;1;3;FIFA World Cup qualification;Scotland;0.4195
+2022-06-01;PL;WA;2;1;UEFA Nations League;Poland;0.3146
+2022-06-02;CZ;CH;2;1;UEFA Nations League;Czech Republic;0.3149
+2022-06-02;ES;PT;1;1;UEFA Nations League;Spain;0.3149
+2022-06-02;RS;NO;0;1;UEFA Nations League;Serbia;0.3149
+2022-06-02;SI;SE;0;2;UEFA Nations League;Slovenia;0.3149
+2022-06-02;EI;GR;0;1;UEFA Nations League;Northern Ireland;0.3149
+2022-06-02;CY;KO;0;2;UEFA Nations League;Cyprus;0.3149
+2022-06-02;GE;GI;4;0;UEFA Nations League;Georgia;0.3149
+2022-06-02;BG;NM;1;1;UEFA Nations League;Bulgaria;0.3149
+2022-06-02;EE;SM;2;0;UEFA Nations League;Estonia;0.3149
+2022-06-03;HR;AT;0;3;UEFA Nations League;Croatia;0.3152
+2022-06-03;FR;DK;1;2;UEFA Nations League;France;0.3152
+2022-06-03;BE;NL;1;4;UEFA Nations League;Belgium;0.3152
+2022-06-03;KZ;AZ;2;0;UEFA Nations League;Kazakhstan;0.3152
+2022-06-03;BY;SK;0;1;UEFA Nations League;Serbia;0.3152
+2022-06-03;LI;MD;0;2;UEFA Nations League;Liechtenstein;0.3152
+2022-06-03;LV;AD;3;0;UEFA Nations League;Latvia;0.3152
+2022-06-04;HU;EN;1;0;UEFA Nations League;Hungary;0.3155
+2022-06-04;IT;DE;1;1;UEFA Nations League;Italy;0.3155
+2022-06-04;AM;IE;1;0;UEFA Nations League;Armenia;0.3155
+2022-06-04;FI;BA;1;1;UEFA Nations League;Finland;0.3155
+2022-06-04;ME;RO;2;0;UEFA Nations League;Montenegro;0.3155
+2022-06-04;LT;LU;0;2;UEFA Nations League;Lithuania;0.3155
+2022-06-04;TR;FO;4;0;UEFA Nations League;Turkey;0.3155
+2022-06-05;WA;UA;1;0;FIFA World Cup qualification;Wales;0.4211
+2022-06-05;PT;CH;4;0;UEFA Nations League;Portugal;0.3158
+2022-06-05;CZ;ES;2;2;UEFA Nations League;Czech Republic;0.3158
+2022-06-05;RS;SI;4;1;UEFA Nations League;Serbia;0.3158
+2022-06-05;SE;NO;1;2;UEFA Nations League;Sweden;0.3158
+2022-06-05;CY;EI;0;0;UEFA Nations League;Cyprus;0.3158
+2022-06-05;KO;GR;0;1;UEFA Nations League;Kosovo;0.3158
+2022-06-05;GI;NM;0;2;UEFA Nations League;Gibraltar;0.3158
+2022-06-05;BG;GE;2;5;UEFA Nations League;Bulgaria;0.3158
+2022-06-05;SM;MT;0;2;UEFA Nations League;San Marino;0.3158
+2022-06-06;AT;DK;1;2;UEFA Nations League;Austria;0.3161
+2022-06-06;HR;FR;1;1;UEFA Nations League;Croatia;0.3161
+2022-06-06;IS;AL;1;1;UEFA Nations League;Iceland;0.3161
+2022-06-06;BY;AZ;0;0;UEFA Nations League;Serbia;0.3161
+2022-06-06;SK;KZ;0;1;UEFA Nations League;Slovakia;0.3161
+2022-06-06;LV;LI;1;0;UEFA Nations League;Latvia;0.3161
+2022-06-06;AD;MD;0;0;UEFA Nations League;Andorra;0.3161
+2022-06-07;DE;EN;1;1;UEFA Nations League;Germany;0.3164
+2022-06-07;IT;HU;2;1;UEFA Nations League;Italy;0.3164
+2022-06-07;FI;ME;2;0;UEFA Nations League;Finland;0.3164
+2022-06-07;BA;RO;1;0;UEFA Nations League;Bosnia and Herzegovina;0.3164
+2022-06-07;FO;LU;0;1;UEFA Nations League;Faroe Islands;0.3164
+2022-06-07;LT;TR;0;6;UEFA Nations League;Lithuania;0.3164
+2022-06-08;WA;NL;1;2;UEFA Nations League;Wales;0.3167
+2022-06-08;BE;PL;6;1;UEFA Nations League;Belgium;0.3167
+2022-06-08;IE;UA;0;1;UEFA Nations League;Republic of Ireland;0.3167
+2022-06-08;SQ;AM;2;0;UEFA Nations League;Scotland;0.3167
+2022-06-09;PT;CZ;2;0;UEFA Nations League;Portugal;0.317
+2022-06-09;CH;ES;0;1;UEFA Nations League;Switzerland;0.317
+2022-06-09;NO;SI;0;0;UEFA Nations League;Norway;0.317
+2022-06-09;SE;RS;0;1;UEFA Nations League;Sweden;0.317
+2022-06-09;KO;EI;3;2;UEFA Nations League;Kosovo;0.317
+2022-06-09;GR;CY;3;0;UEFA Nations League;Greece;0.317
+2022-06-09;GI;BG;1;1;UEFA Nations League;Gibraltar;0.317
+2022-06-09;NM;GE;0;3;UEFA Nations League;North Macedonia;0.317
+2022-06-09;MT;EE;1;2;UEFA Nations League;Malta;0.317
+2022-06-09;SM;IS;0;1;Friendly;San Marino;0.2113
+2022-06-10;AT;FR;1;1;UEFA Nations League;Austria;0.3173
+2022-06-10;DK;HR;0;1;UEFA Nations League;Denmark;0.3173
+2022-06-10;AZ;SK;0;1;UEFA Nations League;Azerbaijan;0.3173
+2022-06-10;BY;KZ;1;1;UEFA Nations League;Serbia;0.3173
+2022-06-10;MD;LV;2;4;UEFA Nations League;Moldova;0.3173
+2022-06-10;AD;LI;2;1;UEFA Nations League;Andorra;0.3173
+2022-06-11;EN;IT;0;0;UEFA Nations League;England;0.3176
+2022-06-11;HU;DE;1;1;UEFA Nations League;Hungary;0.3176
+2022-06-11;WA;BE;1;1;UEFA Nations League;Wales;0.3176
+2022-06-11;NL;PL;2;2;UEFA Nations League;Netherlands;0.3176
+2022-06-11;UA;AM;3;0;UEFA Nations League;Poland;0.3176
+2022-06-11;IE;SQ;3;0;UEFA Nations League;Republic of Ireland;0.3176
+2022-06-11;ME;BA;1;1;UEFA Nations League;Montenegro;0.3176
+2022-06-11;RO;FI;1;0;UEFA Nations League;Romania;0.3176
+2022-06-11;FO;LT;2;1;UEFA Nations League;Faroe Islands;0.3176
+2022-06-11;LU;TR;0;2;UEFA Nations League;Luxembourg;0.3176
+2022-06-12;ES;CZ;2;0;UEFA Nations League;Spain;0.3179
+2022-06-12;CH;PT;1;0;UEFA Nations League;Switzerland;0.3179
+2022-06-12;NO;SE;3;2;UEFA Nations League;Norway;0.3179
+2022-06-12;SI;RS;2;2;UEFA Nations League;Slovenia;0.3179
+2022-06-12;EI;CY;2;2;UEFA Nations League;Northern Ireland;0.3179
+2022-06-12;GR;KO;2;0;UEFA Nations League;Greece;0.3179
+2022-06-12;NM;GI;4;0;UEFA Nations League;North Macedonia;0.3179
+2022-06-12;GE;BG;0;0;UEFA Nations League;Georgia;0.3179
+2022-06-12;MT;SM;1;0;UEFA Nations League;Malta;0.3179
+2022-06-13;DK;AT;2;0;UEFA Nations League;Denmark;0.3182
+2022-06-13;FR;HR;0;1;UEFA Nations League;France;0.3182
+2022-06-13;AZ;BY;2;0;UEFA Nations League;Azerbaijan;0.3182
+2022-06-13;KZ;SK;2;1;UEFA Nations League;Kazakhstan;0.3182
+2022-06-13;AL;EE;0;0;Friendly;Albania;0.2122
+2022-06-14;EN;HU;0;4;UEFA Nations League;England;0.3185
+2022-06-14;DE;IT;5;2;UEFA Nations League;Germany;0.3185
+2022-06-14;NL;WA;3;2;UEFA Nations League;Netherlands;0.3185
+2022-06-14;PL;BE;0;1;UEFA Nations League;Poland;0.3185
+2022-06-14;AM;SQ;1;4;UEFA Nations League;Armenia;0.3185
+2022-06-14;UA;IE;1;1;UEFA Nations League;Poland;0.3185
+2022-06-14;BA;FI;3;2;UEFA Nations League;Bosnia and Herzegovina;0.3185
+2022-06-14;RO;ME;0;3;UEFA Nations League;Romania;0.3185
+2022-06-14;LU;FO;2;2;UEFA Nations League;Luxembourg;0.3185
+2022-06-14;TR;LT;2;0;UEFA Nations League;Turkey;0.3185
+2022-06-14;MD;AD;2;1;UEFA Nations League;Moldova;0.3185
+2022-06-14;LI;LV;0;2;UEFA Nations League;Liechtenstein;0.3185
+2022-09-21;SQ;UA;3;0;UEFA Nations League;Scotland;0.3502
+2022-09-22;HR;DK;2;1;UEFA Nations League;Croatia;0.3506
+2022-09-22;FR;AT;2;0;UEFA Nations League;France;0.3506
+2022-09-22;BE;WA;2;1;UEFA Nations League;Belgium;0.3506
+2022-09-22;PL;NL;0;2;UEFA Nations League;Poland;0.3506
+2022-09-22;LT;FO;1;1;UEFA Nations League;Lithuania;0.3506
+2022-09-22;TR;LU;3;3;UEFA Nations League;Turkey;0.3506
+2022-09-22;KZ;BY;2;1;UEFA Nations League;Kazakhstan;0.3506
+2022-09-22;SK;AZ;1;2;UEFA Nations League;Slovakia;0.3506
+2022-09-22;LV;MD;1;2;UEFA Nations League;Latvia;0.3506
+2022-09-22;LI;AD;0;2;UEFA Nations League;Liechtenstein;0.3506
+2022-09-23;DE;HU;0;1;UEFA Nations League;Germany;0.3509
+2022-09-23;IT;EN;1;0;UEFA Nations League;Italy;0.3509
+2022-09-23;BA;ME;1;0;UEFA Nations League;Bosnia and Herzegovina;0.3509
+2022-09-23;FI;RO;1;1;UEFA Nations League;Finland;0.3509
+2022-09-23;GE;NM;2;0;UEFA Nations League;Georgia;0.3509
+2022-09-23;BG;GI;5;1;UEFA Nations League;Bulgaria;0.3509
+2022-09-23;EE;MT;2;1;UEFA Nations League;Estonia;0.3509
+2022-09-24;CZ;PT;0;4;UEFA Nations League;Czech Republic;0.3512
+2022-09-24;ES;CH;1;2;UEFA Nations League;Spain;0.3512
+2022-09-24;AM;UA;0;5;UEFA Nations League;Armenia;0.3512
+2022-09-24;SQ;IE;2;1;UEFA Nations League;Scotland;0.3512
+2022-09-24;SI;NO;2;1;UEFA Nations League;Slovenia;0.3512
+2022-09-24;RS;SE;4;1;UEFA Nations League;Serbia;0.3512
+2022-09-24;EI;KO;2;1;UEFA Nations League;Northern Ireland;0.3512
+2022-09-24;CY;GR;1;0;UEFA Nations League;Cyprus;0.3512
+2022-09-25;AT;HR;1;3;UEFA Nations League;Austria;0.3516
+2022-09-25;DK;FR;2;0;UEFA Nations League;Denmark;0.3516
+2022-09-25;WA;PL;0;1;UEFA Nations League;Wales;0.3516
+2022-09-25;NL;BE;1;0;UEFA Nations League;Netherlands;0.3516
+2022-09-25;FO;TR;2;1;UEFA Nations League;Faroe Islands;0.3516
+2022-09-25;LU;LT;1;0;UEFA Nations League;Luxembourg;0.3516
+2022-09-25;SK;BY;1;1;UEFA Nations League;Serbia;0.3516
+2022-09-25;AZ;KZ;3;0;UEFA Nations League;Azerbaijan;0.3516
+2022-09-25;AD;LV;1;1;UEFA Nations League;Andorra;0.3516
+2022-09-25;MD;LI;2;0;UEFA Nations League;Moldova;0.3516
+2022-09-26;EN;DE;3;3;UEFA Nations League;England;0.3519
+2022-09-26;HU;IT;0;2;UEFA Nations League;Hungary;0.3519
+2022-09-26;ME;FI;0;2;UEFA Nations League;Montenegro;0.3519
+2022-09-26;RO;BA;4;1;UEFA Nations League;Romania;0.3519
+2022-09-26;GI;GE;1;2;UEFA Nations League;Gibraltar;0.3519
+2022-09-26;NM;BG;0;1;UEFA Nations League;North Macedonia;0.3519
+2022-09-26;SM;EE;0;4;UEFA Nations League;San Marino;0.3519
+2022-09-27;PT;ES;0;1;UEFA Nations League;Portugal;0.3523
+2022-09-27;CH;CZ;2;1;UEFA Nations League;Switzerland;0.3523
+2022-09-27;IE;AM;3;2;UEFA Nations League;Republic of Ireland;0.3523
+2022-09-27;UA;SQ;0;0;UEFA Nations League;Poland;0.3523
+2022-09-27;AL;IS;1;1;UEFA Nations League;Albania;0.3523
+2022-09-27;NO;RS;0;2;UEFA Nations League;Norway;0.3523
+2022-09-27;SE;SI;1;1;UEFA Nations League;Sweden;0.3523
+2022-09-27;KO;CY;5;1;UEFA Nations League;Kosovo;0.3523
+2022-09-27;GR;EI;3;1;UEFA Nations League;Greece;0.3523
+2022-11-16;AL;IT;1;3;Friendly;Albania;0.2464
+2022-11-16;AD;AT;0;1;Friendly;Spain;0.2464
+2022-11-16;CY;BG;0;2;Friendly;Cyprus;0.2464
+2022-11-16;CZ;FO;5;0;Friendly;Czech Republic;0.2464
+2022-11-16;GI;LI;2;0;Friendly;Gibraltar;0.2464
+2022-11-16;KO;AM;2;2;Friendly;Kosovo;0.2464
+2022-11-16;MD;AZ;1;2;Friendly;Moldova;0.2464
+2022-11-16;TR;SQ;2;1;Friendly;Turkey;0.2464
+2022-11-16;LT;IS;0;0;Baltic Cup;Lithuania;0.2956
+2022-11-16;LV;EE;1;1;Baltic Cup;Latvia;0.2956
+2022-11-17;LU;HU;2;2;Friendly;Luxembourg;0.2466
+2022-11-17;MT;GR;2;2;Friendly;Malta;0.2466
+2022-11-17;ME;SK;2;2;Friendly;Montenegro;0.2466
+2022-11-17;NM;FI;1;1;Friendly;North Macedonia;0.2466
+2022-11-17;IE;NO;1;2;Friendly;Republic of Ireland;0.2466
+2022-11-17;RO;SI;1;2;Friendly;Romania;0.2466
+2022-11-19;AL;AM;2;0;Friendly;Albania;0.2471
+2022-11-19;GI;AD;1;0;Friendly;Gibraltar;0.2471
+2022-11-19;KO;FO;1;1;Friendly;Kosovo;0.2471
+2022-11-19;TR;CZ;2;1;Friendly;Turkey;0.2471
+2022-11-19;EE;LT;2;0;Baltic Cup;Estonia;0.2965
+2022-11-19;LV;IS;1;1;Baltic Cup;Latvia;0.2965
+2022-11-20;AT;IT;2;0;Friendly;Austria;0.2473
+2022-11-20;HU;GR;2;1;Friendly;Hungary;0.2473
+2022-11-20;LU;BG;0;0;Friendly;Luxembourg;0.2473
+2022-11-20;MT;IE;0;1;Friendly;Malta;0.2473
+2022-11-20;MD;RO;0;5;Friendly;Moldova;0.2473
+2022-11-20;NM;AZ;1;3;Friendly;North Macedonia;0.2473
+2022-11-20;NO;FI;1;1;Friendly;Norway;0.2473
+2022-11-20;SI;ME;1;0;Friendly;Slovenia;0.2473
+2022-11-26;FR;DK;2;1;FIFA World Cup;Qatar;0.7462
+2022-11-27;ES;DE;1;1;FIFA World Cup;Qatar;0.7469
+2022-11-29;WA;EN;0;3;FIFA World Cup;Qatar;0.7483
+2022-12-01;HR;BE;0;0;FIFA World Cup;Qatar;0.7498
+2022-12-02;RS;CH;2;3;FIFA World Cup;Qatar;0.7505
+2022-12-04;FR;PL;3;1;FIFA World Cup;Qatar;0.7519
+2022-12-06;PT;CH;6;1;FIFA World Cup;Qatar;0.7534
+2022-12-10;EN;FR;1;2;FIFA World Cup;Qatar;0.7563
+2023-01-08;IS;EE;1;1;Friendly;Portugal;0.2592
+2023-01-09;SE;FI;2;0;Friendly;Portugal;0.2594
+2023-01-12;FI;EE;0;1;Friendly;Portugal;0.2602
+2023-01-12;SE;IS;2;1;Friendly;Portugal;0.2602
+2023-03-22;IE;LV;3;2;Friendly;Republic of Ireland;0.278
+2023-03-23;HU;EE;1;0;Friendly;Hungary;0.2782
+2023-03-23;IT;EN;1;2;UEFA Euro qualification;Italy;0.5565
+2023-03-23;NM;MT;2;1;UEFA Euro qualification;North Macedonia;0.5565
+2023-03-23;DK;FI;3;1;UEFA Euro qualification;Denmark;0.5565
+2023-03-23;SM;EI;0;2;UEFA Euro qualification;San Marino;0.5565
+2023-03-23;KZ;SI;1;2;UEFA Euro qualification;Kazakhstan;0.5565
+2023-03-23;PT;LI;4;0;UEFA Euro qualification;Portugal;0.5565
+2023-03-23;BA;IS;3;0;UEFA Euro qualification;Bosnia and Herzegovina;0.5565
+2023-03-23;SK;LU;0;0;UEFA Euro qualification;Slovakia;0.5565
+2023-03-24;GI;GR;0;3;UEFA Euro qualification;Portugal;0.557
+2023-03-24;FR;NL;4;0;UEFA Euro qualification;France;0.557
+2023-03-24;CZ;PL;3;1;UEFA Euro qualification;Czech Republic;0.557
+2023-03-24;MD;FO;1;1;UEFA Euro qualification;Moldova;0.557
+2023-03-24;AT;AZ;4;1;UEFA Euro qualification;Austria;0.557
+2023-03-24;SE;BE;0;3;UEFA Euro qualification;Sweden;0.557
+2023-03-24;BG;ME;0;1;UEFA Euro qualification;Bulgaria;0.557
+2023-03-24;RS;LT;2;0;UEFA Euro qualification;Serbia;0.557
+2023-03-25;SQ;CY;3;0;UEFA Euro qualification;Scotland;0.5576
+2023-03-25;ES;NO;3;0;UEFA Euro qualification;Spain;0.5576
+2023-03-25;HR;WA;1;1;UEFA Euro qualification;Croatia;0.5576
+2023-03-25;AM;TR;1;2;UEFA Euro qualification;Armenia;0.5576
+2023-03-25;BY;CH;0;5;UEFA Euro qualification;Serbia;0.5576
+2023-03-25;AD;RO;0;2;UEFA Euro qualification;Andorra;0.5576
+2023-03-26;EN;UA;2;0;UEFA Euro qualification;England;0.5581
+2023-03-26;MT;IT;0;2;UEFA Euro qualification;Malta;0.5581
+2023-03-26;SI;SM;2;0;UEFA Euro qualification;Slovenia;0.5581
+2023-03-26;KZ;DK;3;2;UEFA Euro qualification;Kazakhstan;0.5581
+2023-03-26;EI;FI;0;1;UEFA Euro qualification;Northern Ireland;0.5581
+2023-03-26;LI;IS;0;7;UEFA Euro qualification;Liechtenstein;0.5581
+2023-03-26;LU;PT;0;6;UEFA Euro qualification;Luxembourg;0.5581
+2023-03-26;SK;BA;2;0;UEFA Euro qualification;Slovakia;0.5581
+2023-03-27;GR;LT;0;0;Friendly;Greece;0.2793
+2023-03-27;NM;FO;1;0;Friendly;North Macedonia;0.2793
+2023-03-27;IE;FR;0;1;UEFA Euro qualification;Republic of Ireland;0.5586
+2023-03-27;NL;GI;3;0;UEFA Euro qualification;Netherlands;0.5586
+2023-03-27;PL;AL;1;0;UEFA Euro qualification;Poland;0.5586
+2023-03-27;MD;CZ;0;0;UEFA Euro qualification;Moldova;0.5586
+2023-03-27;AT;EE;2;1;UEFA Euro qualification;Austria;0.5586
+2023-03-27;SE;AZ;5;0;UEFA Euro qualification;Sweden;0.5586
+2023-03-27;HU;BG;3;0;UEFA Euro qualification;Hungary;0.5586
+2023-03-27;ME;RS;0;2;UEFA Euro qualification;Montenegro;0.5586
+2023-03-28;AM;CY;2;2;Friendly;Armenia;0.2796
+2023-03-28;DE;BE;2;3;Friendly;Germany;0.2796
+2023-03-28;SQ;ES;2;0;UEFA Euro qualification;Scotland;0.5592
+2023-03-28;GE;NO;1;1;UEFA Euro qualification;Georgia;0.5592
+2023-03-28;WA;LV;1;0;UEFA Euro qualification;Wales;0.5592
+2023-03-28;TR;HR;0;2;UEFA Euro qualification;Turkey;0.5592
+2023-03-28;KO;AD;1;1;UEFA Euro qualification;Kosovo;0.5592
+2023-03-28;RO;BY;2;1;UEFA Euro qualification;Romania;0.5592
+2023-06-09;LU;MT;0;1;Friendly;Luxembourg;0.2998
+2023-06-12;DE;UA;3;3;Friendly;Germany;0.3007
+2023-06-14;NL;HR;2;4;UEFA Nations League;Netherlands;0.4519
+2023-06-15;ES;IT;2;1;UEFA Nations League;Netherlands;0.4523
+2023-06-16;PL;DE;1;0;Friendly;Poland;0.3019
+2023-06-16;GI;FR;0;3;UEFA Euro qualification;Portugal;0.6037
+2023-06-16;GR;IE;2;1;UEFA Euro qualification;Greece;0.6037
+2023-06-16;MT;EN;0;4;UEFA Euro qualification;Malta;0.6037
+2023-06-16;NM;UA;2;3;UEFA Euro qualification;North Macedonia;0.6037
+2023-06-16;WA;AM;2;4;UEFA Euro qualification;Wales;0.6037
+2023-06-16;LV;TR;2;3;UEFA Euro qualification;Latvia;0.6037
+2023-06-16;FI;SI;2;0;UEFA Euro qualification;Finland;0.6037
+2023-06-16;DK;EI;1;0;UEFA Euro qualification;Denmark;0.6037
+2023-06-16;SM;KZ;0;3;UEFA Euro qualification;Italy;0.6037
+2023-06-16;AD;CH;1;2;UEFA Euro qualification;Andorra;0.6037
+2023-06-16;KO;RO;0;0;UEFA Euro qualification;Kosovo;0.6037
+2023-06-17;NO;SQ;1;2;UEFA Euro qualification;Norway;0.6043
+2023-06-17;CY;GE;1;2;UEFA Euro qualification;Cyprus;0.6043
+2023-06-17;FO;CZ;0;3;UEFA Euro qualification;Faroe Islands;0.6043
+2023-06-17;AL;MD;2;0;UEFA Euro qualification;Albania;0.6043
+2023-06-17;AZ;EE;1;1;UEFA Euro qualification;Azerbaijan;0.6043
+2023-06-17;BE;AT;1;1;UEFA Euro qualification;Belgium;0.6043
+2023-06-17;LT;BG;1;1;UEFA Euro qualification;Lithuania;0.6043
+2023-06-17;ME;HU;0;0;UEFA Euro qualification;Montenegro;0.6043
+2023-06-17;LU;LI;2;0;UEFA Euro qualification;Luxembourg;0.6043
+2023-06-17;IS;SK;1;2;UEFA Euro qualification;Iceland;0.6043
+2023-06-17;PT;BA;3;0;UEFA Euro qualification;Portugal;0.6043
+2023-06-18;NL;IT;2;3;UEFA Nations League;Netherlands;0.4537
+2023-06-18;HR;ES;0;0;UEFA Nations League;Netherlands;0.4537
+2023-06-19;IE;GI;3;0;UEFA Euro qualification;Republic of Ireland;0.6054
+2023-06-19;FR;GR;1;0;UEFA Euro qualification;France;0.6054
+2023-06-19;UA;MT;1;0;UEFA Euro qualification;Slovakia;0.6054
+2023-06-19;EN;NM;7;0;UEFA Euro qualification;England;0.6054
+2023-06-19;AM;LV;2;1;UEFA Euro qualification;Armenia;0.6054
+2023-06-19;TR;WA;2;0;UEFA Euro qualification;Turkey;0.6054
+2023-06-19;FI;SM;6;0;UEFA Euro qualification;Finland;0.6054
+2023-06-19;EI;KZ;0;1;UEFA Euro qualification;Northern Ireland;0.6054
+2023-06-19;SI;DK;1;1;UEFA Euro qualification;Slovenia;0.6054
+2023-06-19;BY;KO;2;1;UEFA Euro qualification;Hungary;0.6054
+2023-06-19;CH;RO;2;2;UEFA Euro qualification;Switzerland;0.6054
+2023-06-20;ME;CZ;1;4;Friendly;Montenegro;0.303
+2023-06-20;SQ;GE;2;0;UEFA Euro qualification;Scotland;0.606
+2023-06-20;NO;CY;3;1;UEFA Euro qualification;Norway;0.606
+2023-06-20;FO;AL;1;3;UEFA Euro qualification;Faroe Islands;0.606
+2023-06-20;MD;PL;3;2;UEFA Euro qualification;Moldova;0.606
+2023-06-20;AT;SE;2;0;UEFA Euro qualification;Austria;0.606
+2023-06-20;EE;BE;0;3;UEFA Euro qualification;Estonia;0.606
+2023-06-20;HU;LT;2;0;UEFA Euro qualification;Hungary;0.606
+2023-06-20;BG;RS;1;1;UEFA Euro qualification;Bulgaria;0.606
+2023-06-20;IS;PT;0;1;UEFA Euro qualification;Iceland;0.606
+2023-06-20;BA;LU;0;2;UEFA Euro qualification;Bosnia and Herzegovina;0.606
+2023-06-20;LI;SK;0;1;UEFA Euro qualification;Liechtenstein;0.606
+2023-09-06;MT;GI;1;0;Friendly;Malta;0.3265
+2023-09-07;AT;MD;1;1;Friendly;Austria;0.3268
+2023-09-07;FR;IE;2;0;UEFA Euro qualification;France;0.6537
+2023-09-07;NL;GR;3;0;UEFA Euro qualification;Netherlands;0.6537
+2023-09-07;CZ;AL;1;1;UEFA Euro qualification;Czech Republic;0.6537
+2023-09-07;PL;FO;2;0;UEFA Euro qualification;Poland;0.6537
+2023-09-07;RS;HU;1;2;UEFA Euro qualification;Serbia;0.6537
+2023-09-07;LT;ME;2;2;UEFA Euro qualification;Lithuania;0.6537
+2023-09-07;KZ;FI;0;1;UEFA Euro qualification;Kazakhstan;0.6537
+2023-09-07;DK;SM;4;0;UEFA Euro qualification;Denmark;0.6537
+2023-09-07;SI;EI;4;2;UEFA Euro qualification;Slovenia;0.6537
+2023-09-08;GE;ES;1;7;UEFA Euro qualification;Georgia;0.6543
+2023-09-08;CY;SQ;0;3;UEFA Euro qualification;Cyprus;0.6543
+2023-09-08;HR;LV;5;0;UEFA Euro qualification;Croatia;0.6543
+2023-09-08;TR;AM;1;1;UEFA Euro qualification;Turkey;0.6543
+2023-09-08;BA;LI;2;1;UEFA Euro qualification;Bosnia and Herzegovina;0.6543
+2023-09-08;LU;IS;3;1;UEFA Euro qualification;Luxembourg;0.6543
+2023-09-08;SK;PT;0;1;UEFA Euro qualification;Slovakia;0.6543
+2023-09-09;UA;EN;1;1;UEFA Euro qualification;Poland;0.6549
+2023-09-09;NM;IT;1;1;UEFA Euro qualification;North Macedonia;0.6549
+2023-09-09;AZ;BE;0;1;UEFA Euro qualification;Azerbaijan;0.6549
+2023-09-09;EE;SE;0;5;UEFA Euro qualification;Estonia;0.6549
+2023-09-09;AD;BY;0;0;UEFA Euro qualification;Andorra;0.6549
+2023-09-09;KO;CH;2;2;UEFA Euro qualification;Kosovo;0.6549
+2023-09-10;HU;CZ;1;1;Friendly;Hungary;0.3278
+2023-09-10;IE;NL;1;2;UEFA Euro qualification;Republic of Ireland;0.6556
+2023-09-10;GR;GI;5;0;UEFA Euro qualification;Greece;0.6556
+2023-09-10;FO;MD;0;1;UEFA Euro qualification;Faroe Islands;0.6556
+2023-09-10;AL;PL;2;0;UEFA Euro qualification;Albania;0.6556
+2023-09-10;ME;BG;2;1;UEFA Euro qualification;Montenegro;0.6556
+2023-09-10;LT;RS;1;3;UEFA Euro qualification;Lithuania;0.6556
+2023-09-10;FI;DK;0;1;UEFA Euro qualification;Finland;0.6556
+2023-09-10;KZ;EI;1;0;UEFA Euro qualification;Kazakhstan;0.6556
+2023-09-10;SM;SI;0;4;UEFA Euro qualification;San Marino;0.6556
+2023-09-11;AM;HR;0;1;UEFA Euro qualification;Armenia;0.6562
+2023-09-11;LV;WA;0;2;UEFA Euro qualification;Latvia;0.6562
+2023-09-11;IS;BA;1;0;UEFA Euro qualification;Iceland;0.6562
+2023-09-11;PT;LU;9;0;UEFA Euro qualification;Portugal;0.6562
+2023-09-11;SK;LI;3;0;UEFA Euro qualification;Slovakia;0.6562
+2023-09-12;DE;FR;2;1;Friendly;Germany;0.3284
+2023-09-12;SQ;EN;1;3;Friendly;Scotland;0.3284
+2023-09-12;NO;GE;2;1;UEFA Euro qualification;Norway;0.6568
+2023-09-12;ES;CY;6;0;UEFA Euro qualification;Spain;0.6568
+2023-09-12;IT;UA;2;1;UEFA Euro qualification;Italy;0.6568
+2023-09-12;MT;NM;0;2;UEFA Euro qualification;Malta;0.6568
+2023-09-12;BE;EE;5;0;UEFA Euro qualification;Belgium;0.6568
+2023-09-12;SE;AT;1;3;UEFA Euro qualification;Sweden;0.6568
+2023-09-12;CH;AD;3;0;UEFA Euro qualification;Switzerland;0.6568
+2023-09-12;RO;KO;2;0;UEFA Euro qualification;Romania;0.6568
+2023-10-11;WA;GI;4;0;Friendly;Wales;0.3377
+2023-10-12;SE;MD;3;1;Friendly;Sweden;0.338
+2023-10-12;ES;SQ;2;0;UEFA Euro qualification;Spain;0.676
+2023-10-12;CY;NO;0;4;UEFA Euro qualification;Cyprus;0.676
+2023-10-12;LV;AM;2;0;UEFA Euro qualification;Latvia;0.676
+2023-10-12;HR;TR;0;1;UEFA Euro qualification;Croatia;0.676
+2023-10-12;FO;PL;0;2;UEFA Euro qualification;Faroe Islands;0.676
+2023-10-12;AL;CZ;3;0;UEFA Euro qualification;Albania;0.676
+2023-10-12;AD;KO;0;3;UEFA Euro qualification;Andorra;0.676
+2023-10-12;BY;RO;0;0;UEFA Euro qualification;Hungary;0.676
+2023-10-13;IE;GR;0;2;UEFA Euro qualification;Republic of Ireland;0.6766
+2023-10-13;NL;FR;1;2;UEFA Euro qualification;Netherlands;0.6766
+2023-10-13;EE;AZ;0;2;UEFA Euro qualification;Estonia;0.6766
+2023-10-13;AT;BE;2;3;UEFA Euro qualification;Austria;0.6766
+2023-10-13;IS;LU;1;1;UEFA Euro qualification;Iceland;0.6766
+2023-10-13;PT;SK;3;2;UEFA Euro qualification;Portugal;0.6766
+2023-10-13;LI;BA;0;2;UEFA Euro qualification;Liechtenstein;0.6766
+2023-10-14;UA;NM;2;0;UEFA Euro qualification;Czech Republic;0.6773
+2023-10-14;IT;MT;4;0;UEFA Euro qualification;Italy;0.6773
+2023-10-14;BG;LT;0;2;UEFA Euro qualification;Bulgaria;0.6773
+2023-10-14;HU;RS;2;1;UEFA Euro qualification;Hungary;0.6773
+2023-10-14;EI;SM;3;0;UEFA Euro qualification;Northern Ireland;0.6773
+2023-10-14;SI;FI;3;0;UEFA Euro qualification;Slovenia;0.6773
+2023-10-14;DK;KZ;3;1;UEFA Euro qualification;Denmark;0.6773
+2023-10-15;GE;CY;4;0;UEFA Euro qualification;Georgia;0.6779
+2023-10-15;NO;ES;0;1;UEFA Euro qualification;Norway;0.6779
+2023-10-15;WA;HR;2;1;UEFA Euro qualification;Wales;0.6779
+2023-10-15;TR;LV;4;0;UEFA Euro qualification;Turkey;0.6779
+2023-10-15;CZ;FO;1;0;UEFA Euro qualification;Czech Republic;0.6779
+2023-10-15;PL;MD;1;1;UEFA Euro qualification;Poland;0.6779
+2023-10-15;CH;BY;3;3;UEFA Euro qualification;Switzerland;0.6779
+2023-10-15;RO;AD;4;0;UEFA Euro qualification;Romania;0.6779
+2023-10-16;GI;IE;0;4;UEFA Euro qualification;Portugal;0.6786
+2023-10-16;GR;NL;0;1;UEFA Euro qualification;Greece;0.6786
+2023-10-16;AZ;AT;0;1;UEFA Euro qualification;Azerbaijan;0.6786
+2023-10-16;BE;SE;1;1;UEFA Euro qualification;Belgium;0.6786
+2023-10-16;IS;LI;4;0;UEFA Euro qualification;Iceland;0.6786
+2023-10-16;BA;PT;0;5;UEFA Euro qualification;Bosnia and Herzegovina;0.6786
+2023-10-16;LU;SK;0;1;UEFA Euro qualification;Luxembourg;0.6786
+2023-10-17;AL;BG;2;0;Friendly;Albania;0.3396
+2023-10-17;FR;SQ;4;1;Friendly;France;0.3396
+2023-10-17;NM;AM;3;1;Friendly;North Macedonia;0.3396
+2023-10-17;EN;IT;3;1;UEFA Euro qualification;England;0.6792
+2023-10-17;MT;UA;1;3;UEFA Euro qualification;Malta;0.6792
+2023-10-17;RS;ME;3;1;UEFA Euro qualification;Serbia;0.6792
+2023-10-17;LT;HU;2;2;UEFA Euro qualification;Lithuania;0.6792
+2023-10-17;FI;KZ;1;2;UEFA Euro qualification;Finland;0.6792
+2023-10-17;EI;SI;0;1;UEFA Euro qualification;Northern Ireland;0.6792
+2023-10-17;SM;DK;1;2;UEFA Euro qualification;San Marino;0.6792
+2023-11-15;BE;RS;1;0;Friendly;Belgium;0.3492
+2023-11-16;NO;FO;2;0;Friendly;Norway;0.3495
+2023-11-16;CY;ES;1;3;UEFA Euro qualification;Cyprus;0.699
+2023-11-16;GE;SQ;2;2;UEFA Euro qualification;Georgia;0.699
+2023-11-16;EE;AT;0;2;UEFA Euro qualification;Estonia;0.699
+2023-11-16;AZ;SE;3;0;UEFA Euro qualification;Azerbaijan;0.699
+2023-11-16;BG;HU;2;2;UEFA Euro qualification;Bulgaria;0.699
+2023-11-16;ME;LT;2;0;UEFA Euro qualification;Montenegro;0.699
+2023-11-16;LI;PT;0;2;UEFA Euro qualification;Liechtenstein;0.699
+2023-11-16;LU;BA;4;1;UEFA Euro qualification;Luxembourg;0.699
+2023-11-16;SK;IS;4;2;UEFA Euro qualification;Slovakia;0.699
+2023-11-17;EN;MT;2;0;UEFA Euro qualification;England;0.6997
+2023-11-17;IT;NM;5;2;UEFA Euro qualification;Italy;0.6997
+2023-11-17;MD;AL;1;1;UEFA Euro qualification;Moldova;0.6997
+2023-11-17;PL;CZ;1;1;UEFA Euro qualification;Poland;0.6997
+2023-11-17;FI;EI;4;0;UEFA Euro qualification;Finland;0.6997
+2023-11-17;DK;SI;2;1;UEFA Euro qualification;Denmark;0.6997
+2023-11-17;KZ;SM;3;1;UEFA Euro qualification;Kazakhstan;0.6997
+2023-11-18;DE;TR;2;3;Friendly;Germany;0.3502
+2023-11-18;FR;GI;14;0;UEFA Euro qualification;France;0.7004
+2023-11-18;NL;IE;1;0;UEFA Euro qualification;Netherlands;0.7004
+2023-11-18;AM;WA;1;1;UEFA Euro qualification;Armenia;0.7004
+2023-11-18;LV;HR;0;2;UEFA Euro qualification;Latvia;0.7004
+2023-11-18;BY;AD;1;0;UEFA Euro qualification;Hungary;0.7004
+2023-11-18;CH;KO;1;1;UEFA Euro qualification;Switzerland;0.7004
+2023-11-19;CY;LT;1;0;Friendly;Cyprus;0.3505
+2023-11-19;SQ;NO;3;3;UEFA Euro qualification;Scotland;0.7011
+2023-11-19;ES;GE;3;1;UEFA Euro qualification;Spain;0.7011
+2023-11-19;BE;AZ;5;0;UEFA Euro qualification;Belgium;0.7011
+2023-11-19;SE;EE;2;0;UEFA Euro qualification;Sweden;0.7011
+2023-11-19;HU;ME;3;1;UEFA Euro qualification;Hungary;0.7011
+2023-11-19;RS;BG;2;2;UEFA Euro qualification;Serbia;0.7011
+2023-11-19;PT;IS;2;0;UEFA Euro qualification;Portugal;0.7011
+2023-11-19;BA;SK;1;2;UEFA Euro qualification;Bosnia and Herzegovina;0.7011
+2023-11-19;LI;LU;0;1;UEFA Euro qualification;Liechtenstein;0.7011
+2023-11-20;NM;EN;1;1;UEFA Euro qualification;North Macedonia;0.7017
+2023-11-20;UA;IT;0;0;UEFA Euro qualification;Germany;0.7017
+2023-11-20;AL;FO;0;0;UEFA Euro qualification;Albania;0.7017
+2023-11-20;CZ;MD;3;0;UEFA Euro qualification;Czech Republic;0.7017
+2023-11-20;EI;DK;2;0;UEFA Euro qualification;Northern Ireland;0.7017
+2023-11-20;SM;FI;1;2;UEFA Euro qualification;San Marino;0.7017
+2023-11-20;SI;KZ;2;1;UEFA Euro qualification;Slovenia;0.7017
+2023-11-21;AT;DE;2;0;Friendly;Austria;0.3512
+2023-11-21;PL;LV;2;0;Friendly;Poland;0.3512
+2023-11-21;GI;NL;0;6;UEFA Euro qualification;Portugal;0.7024
+2023-11-21;GR;FR;2;2;UEFA Euro qualification;Greece;0.7024
+2023-11-21;WA;TR;1;1;UEFA Euro qualification;Wales;0.7024
+2023-11-21;HR;AM;1;0;UEFA Euro qualification;Croatia;0.7024
+2023-11-21;KO;BY;0;1;UEFA Euro qualification;Kosovo;0.7024
+2023-11-21;RO;CH;1;0;UEFA Euro qualification;Romania;0.7024
+2024-01-12;SE;EE;2;1;Friendly;Cyprus;0.3691
+2024-03-21;GI;LT;0;1;UEFA Nations League;Portugal;0.5916
+2024-03-21;PL;EE;5;1;UEFA Euro qualification;Poland;0.7887
+2024-03-21;WA;FI;4;1;UEFA Euro qualification;Wales;0.7887
+2024-03-21;BA;UA;1;2;UEFA Euro qualification;Bosnia and Herzegovina;0.7887
+2024-03-21;GE;LU;2;0;UEFA Euro qualification;Georgia;0.7887
+2024-03-21;GR;KZ;5;0;UEFA Euro qualification;Greece;0.7887
+2024-03-21;CY;LV;1;1;Friendly;Cyprus;0.3944
+2024-03-21;MT;SI;2;2;Friendly;Malta;0.3944
+2024-03-21;ME;BY;2;0;Friendly;Turkey;0.3944
+2024-03-21;PT;SE;5;2;Friendly;Portugal;0.3944
+2024-03-22;AM;KO;0;1;Friendly;Armenia;0.3948
+2024-03-22;HU;TR;1;0;Friendly;Hungary;0.3948
+2024-03-22;LI;FO;0;4;Friendly;Spain;0.3948
+2024-03-22;NL;SQ;4;0;Friendly;Netherlands;0.3948
+2024-03-22;NM;MD;1;1;Friendly;Turkey;0.3948
+2024-03-22;NO;CZ;1;2;Friendly;Norway;0.3948
+2024-03-22;RO;EI;1;1;Friendly;Romania;0.3948
+2024-03-23;DK;CH;0;0;Friendly;Denmark;0.3951
+2024-03-23;FR;DE;0;2;Friendly;France;0.3951
+2024-03-23;IE;BE;0;0;Friendly;Republic of Ireland;0.3951
+2024-03-23;SK;AT;0;2;Friendly;Slovakia;0.3951
+2024-03-25;AZ;BG;1;1;FIFA Series;Azerbaijan;0.4751
+2024-03-25;CY;RS;0;1;Friendly;Cyprus;0.3959
+2024-03-25;ME;NM;1;0;Friendly;Turkey;0.3959
+2024-03-25;SE;AL;1;0;Friendly;Sweden;0.3959
+2024-03-26;LT;GI;1;0;UEFA Nations League;Lithuania;0.5944
+2024-03-26;WA;PL;0;0;UEFA Euro qualification;Wales;0.7925
+2024-03-26;UA;IS;2;1;UEFA Euro qualification;Poland;0.7925
+2024-03-26;GE;GR;0;0;UEFA Euro qualification;Georgia;0.7925
+2024-03-26;AT;TR;6;1;Friendly;Austria;0.3963
+2024-03-26;CZ;AM;2;1;Friendly;Czech Republic;0.3963
+2024-03-26;DK;FO;2;0;Friendly;Denmark;0.3963
+2024-03-26;EN;BE;2;2;Friendly;England;0.3963
+2024-03-26;DE;NL;2;1;Friendly;Germany;0.3963
+2024-03-26;HU;KO;2;0;Friendly;Hungary;0.3963
+2024-03-26;LV;LI;1;1;Friendly;Cyprus;0.3963
+2024-03-26;MT;BY;0;0;Friendly;Malta;0.3963
+2024-03-26;NO;SK;1;1;Friendly;Norway;0.3963
+2024-03-26;IE;CH;0;1;Friendly;Republic of Ireland;0.3963
+2024-03-26;SQ;EI;0;1;Friendly;Scotland;0.3963
+2024-03-26;SI;PT;2;0;Friendly;Slovenia;0.3963
+2024-03-26;FI;EE;2;1;Friendly;Finland;0.3963
+2024-06-03;AL;LI;3;0;Friendly;Hungary;0.4234
+2024-06-03;HR;NM;3;0;Friendly;Croatia;0.4234
+2024-06-03;EN;BA;3;0;Friendly;England;0.4234
+2024-06-03;DE;UA;0;0;Friendly;Germany;0.4234
+2024-06-03;GI;SQ;0;2;Friendly;Portugal;0.4234
+2024-06-04;AT;RS;2;1;Friendly;Austria;0.4238
+2024-06-04;IT;TR;0;0;Friendly;Italy;0.4238
+2024-06-04;PT;FI;4;2;Friendly;Portugal;0.4238
+2024-06-04;IE;HU;2;1;Friendly;Republic of Ireland;0.4238
+2024-06-04;RO;BG;0;0;Friendly;Romania;0.4238
+2024-06-04;SI;AM;2;1;Friendly;Slovenia;0.4238
+2024-06-04;CH;EE;4;0;Friendly;Switzerland;0.4238
+2024-06-05;BE;ME;2;0;Friendly;Belgium;0.4242
+2024-06-05;DK;SE;2;1;Friendly;Denmark;0.4242
+2024-06-05;FR;LU;3;0;Friendly;France;0.4242
+2024-06-05;NO;KO;3;0;Friendly;Norway;0.4242
+2024-06-05;SM;SK;0;4;Friendly;Austria;0.4242
+2024-06-05;ES;AD;5;0;Friendly;Spain;0.4242
+2024-06-06;GI;WA;0;0;Friendly;Portugal;0.4246
+2024-06-07;AL;AZ;3;1;Friendly;Hungary;0.425
+2024-06-07;AM;KZ;2;1;Friendly;Armenia;0.425
+2024-06-07;BY;RU;0;4;Friendly;Belarus;0.425
+2024-06-07;CZ;MT;7;1;Friendly;Austria;0.425
+2024-06-07;EN;IS;0;1;Friendly;England;0.425
+2024-06-07;DE;GR;2;1;Friendly;Germany;0.425
+2024-06-07;PL;UA;3;1;Friendly;Poland;0.425
+2024-06-07;RO;LI;0;0;Friendly;Romania;0.425
+2024-06-07;SQ;FI;2;2;Friendly;Scotland;0.425
+2024-06-08;LV;LT;0;2;Baltic Cup;Latvia;0.5105
+2024-06-08;EE;FO;4;1;Baltic Cup;Estonia;0.5105
+2024-06-08;BE;LU;3;0;Friendly;Belgium;0.4254
+2024-06-08;DK;NO;3;1;Friendly;Denmark;0.4254
+2024-06-08;MD;CY;3;2;Friendly;Moldova;0.4254
+2024-06-08;PT;HR;1;2;Friendly;Portugal;0.4254
+2024-06-08;SI;BG;1;1;Friendly;Slovenia;0.4254
+2024-06-08;ES;EI;5;1;Friendly;Spain;0.4254
+2024-06-08;SE;RS;0;3;Friendly;Sweden;0.4254
+2024-06-08;CH;AT;1;1;Friendly;Switzerland;0.4254
+2024-06-09;IT;BA;1;0;Friendly;Italy;0.4258
+2024-06-09;ME;GE;1;3;Friendly;Montenegro;0.4258
+2024-06-09;SK;WA;4;0;Friendly;Slovakia;0.4258
+2024-06-10;CZ;NM;2;1;Friendly;Czech Republic;0.4262
+2024-06-10;NL;IS;4;0;Friendly;Netherlands;0.4262
+2024-06-10;PL;TR;2;1;Friendly;Poland;0.4262
+2024-06-11;LV;FO;1;0;Baltic Cup;Latvia;0.5119
+2024-06-11;LT;EE;1;1;Baltic Cup;Lithuania;0.5119
+2024-06-11;AD;EI;0;2;Friendly;Spain;0.4266
+2024-06-11;AZ;KZ;3;2;Friendly;Hungary;0.4266
+2024-06-11;GR;MT;2;0;Friendly;Austria;0.4266
+2024-06-11;MD;UA;0;4;Friendly;Moldova;0.4266
+2024-06-11;PT;IE;3;0;Friendly;Portugal;0.4266
+2024-06-11;SM;CY;1;4;Friendly;San Marino;0.4266
+2024-06-14;DE;SQ;5;1;UEFA Euro;Germany;1.2835
+2024-06-15;HU;CH;1;3;UEFA Euro;Germany;1.2847
+2024-06-15;ES;HR;3;0;UEFA Euro;Germany;1.2847
+2024-06-15;IT;AL;2;1;UEFA Euro;Germany;1.2847
+2024-06-16;SI;DK;1;1;UEFA Euro;Germany;1.286
+2024-06-16;RS;EN;0;1;UEFA Euro;Germany;1.286
+2024-06-16;PL;NL;1;2;UEFA Euro;Germany;1.286
+2024-06-17;AT;FR;0;1;UEFA Euro;Germany;1.2872
+2024-06-17;RO;UA;3;0;UEFA Euro;Germany;1.2872
+2024-06-17;BE;SK;0;1;UEFA Euro;Germany;1.2872
+2024-06-18;TR;GE;3;1;UEFA Euro;Germany;1.2884
+2024-06-18;PT;CZ;2;1;UEFA Euro;Germany;1.2884
+2024-06-19;DE;HU;2;0;UEFA Euro;Germany;1.2897
+2024-06-19;SQ;CH;1;1;UEFA Euro;Germany;1.2897
+2024-06-19;HR;AL;2;2;UEFA Euro;Germany;1.2897
+2024-06-20;ES;IT;1;0;UEFA Euro;Germany;1.2909
+2024-06-20;SI;RS;1;1;UEFA Euro;Germany;1.2909
+2024-06-20;DK;EN;1;1;UEFA Euro;Germany;1.2909
+2024-06-21;PL;AT;1;3;UEFA Euro;Germany;1.2922
+2024-06-21;NL;FR;0;0;UEFA Euro;Germany;1.2922
+2024-06-21;SK;UA;1;2;UEFA Euro;Germany;1.2922
+2024-06-22;BE;RO;2;0;UEFA Euro;Germany;1.2934
+2024-06-22;GE;CZ;1;1;UEFA Euro;Germany;1.2934
+2024-06-22;TR;PT;0;3;UEFA Euro;Germany;1.2934
+2024-06-23;DE;CH;1;1;UEFA Euro;Germany;1.2946
+2024-06-23;SQ;HU;0;1;UEFA Euro;Germany;1.2946
+2024-06-24;AL;ES;0;1;UEFA Euro;Germany;1.2959
+2024-06-24;HR;IT;1;1;UEFA Euro;Germany;1.2959
+2024-06-25;EN;SI;0;0;UEFA Euro;Germany;1.2971
+2024-06-25;DK;RS;0;0;UEFA Euro;Germany;1.2971
+2024-06-25;NL;AT;2;3;UEFA Euro;Germany;1.2971
+2024-06-25;FR;PL;1;1;UEFA Euro;Germany;1.2971
+2024-06-26;SK;RO;1;1;UEFA Euro;Germany;1.2984
+2024-06-26;UA;BE;0;0;UEFA Euro;Germany;1.2984
+2024-06-26;GE;PT;2;0;UEFA Euro;Germany;1.2984
+2024-06-26;CZ;TR;1;2;UEFA Euro;Germany;1.2984
+2024-06-29;CH;IT;2;0;UEFA Euro;Germany;1.3021
+2024-06-29;DE;DK;2;0;UEFA Euro;Germany;1.3021
+2024-06-30;EN;SK;2;1;UEFA Euro;Germany;1.3033
+2024-06-30;ES;GE;4;1;UEFA Euro;Germany;1.3033
+2024-07-01;FR;BE;1;0;UEFA Euro;Germany;1.3046
+2024-07-01;PT;SI;0;0;UEFA Euro;Germany;1.3046
+2024-07-02;RO;NL;0;3;UEFA Euro;Germany;1.3058
+2024-07-02;AT;TR;1;2;UEFA Euro;Germany;1.3058
+2024-07-05;DE;ES;1;2;UEFA Euro;Germany;1.3096
+2024-07-05;PT;FR;0;0;UEFA Euro;Germany;1.3096
+2024-07-06;EN;CH;1;1;UEFA Euro;Germany;1.3109
+2024-07-06;NL;TR;2;1;UEFA Euro;Germany;1.3109
+2024-07-09;ES;FR;2;1;UEFA Euro;Germany;1.3146
+2024-07-10;NL;EN;1;2;UEFA Euro;Germany;1.3159
+2024-07-14;ES;EN;2;1;UEFA Euro;Germany;1.321
+2024-09-04;GI;AD;1;0;Friendly;Gibraltar;0.4628
+2024-09-05;PT;HR;2;1;UEFA Nations League;Portugal;0.6949
+2024-09-05;SQ;PL;2;3;UEFA Nations League;Scotland;0.6949
+2024-09-05;DK;CH;2;0;UEFA Nations League;Denmark;0.6949
+2024-09-05;RS;ES;0;0;UEFA Nations League;Serbia;0.6949
+2024-09-05;AZ;SE;1;3;UEFA Nations League;Azerbaijan;0.6949
+2024-09-05;EE;SK;0;1;UEFA Nations League;Estonia;0.6949
+2024-09-05;EI;LU;2;0;UEFA Nations League;Northern Ireland;0.6949
+2024-09-05;BY;BG;0;0;UEFA Nations League;Hungary;0.6949
+2024-09-05;SM;LI;1;0;UEFA Nations League;San Marino;0.6949
+2024-09-06;FR;IT;1;3;UEFA Nations League;France;0.6956
+2024-09-06;KZ;NO;0;0;UEFA Nations League;Kazakhstan;0.6956
+2024-09-06;SI;AT;1;1;UEFA Nations League;Slovenia;0.6956
+2024-09-06;IS;ME;2;0;UEFA Nations League;Iceland;0.6956
+2024-09-06;WA;TR;0;0;UEFA Nations League;Wales;0.6956
+2024-09-06;KO;RO;0;3;UEFA Nations League;Kosovo;0.6956
+2024-09-06;LT;CY;0;1;UEFA Nations League;Lithuania;0.6956
+2024-09-07;DE;HU;5;0;UEFA Nations League;Germany;0.6962
+2024-09-07;NL;BA;5;2;UEFA Nations League;Netherlands;0.6962
+2024-09-07;GE;CZ;4;1;UEFA Nations League;Georgia;0.6962
+2024-09-07;UA;AL;1;2;UEFA Nations League;Czech Republic;0.6962
+2024-09-07;IE;EN;0;2;UEFA Nations League;Republic of Ireland;0.6962
+2024-09-07;GR;FI;3;0;UEFA Nations League;Greece;0.6962
+2024-09-07;FO;NM;1;1;UEFA Nations League;Faroe Islands;0.6962
+2024-09-07;AM;LV;4;1;UEFA Nations League;Armenia;0.6962
+2024-09-07;MD;MT;2;0;UEFA Nations League;Moldova;0.6962
+2024-09-08;PT;SQ;2;1;UEFA Nations League;Portugal;0.6969
+2024-09-08;HR;PL;1;0;UEFA Nations League;Croatia;0.6969
+2024-09-08;DK;RS;2;0;UEFA Nations League;Denmark;0.6969
+2024-09-08;CH;ES;1;4;UEFA Nations League;Switzerland;0.6969
+2024-09-08;SK;AZ;2;0;UEFA Nations League;Slovakia;0.6969
+2024-09-08;SE;EE;3;0;UEFA Nations League;Sweden;0.6969
+2024-09-08;LU;BY;0;1;UEFA Nations League;Luxembourg;0.6969
+2024-09-08;BG;EI;1;0;UEFA Nations League;Bulgaria;0.6969
+2024-09-08;GI;LI;2;2;UEFA Nations League;Gibraltar;0.6969
+2024-09-09;FR;BE;2;0;UEFA Nations League;France;0.6976
+2024-09-09;NO;AT;2;1;UEFA Nations League;Norway;0.6976
+2024-09-09;SI;KZ;3;0;UEFA Nations League;Slovenia;0.6976
+2024-09-09;ME;WA;1;2;UEFA Nations League;Montenegro;0.6976
+2024-09-09;TR;IS;3;1;UEFA Nations League;Turkey;0.6976
+2024-09-09;CY;KO;0;4;UEFA Nations League;Cyprus;0.6976
+2024-09-09;RO;LT;3;1;UEFA Nations League;Romania;0.6976
+2024-09-10;MD;SM;1;0;Friendly;Moldova;0.4655
+2024-09-10;HU;BA;0;0;UEFA Nations League;Hungary;0.6982
+2024-09-10;NL;DE;2;2;UEFA Nations League;Netherlands;0.6982
+2024-09-10;AL;GE;0;1;UEFA Nations League;Albania;0.6982
+2024-09-10;CZ;UA;3;2;UEFA Nations League;Czech Republic;0.6982
+2024-09-10;EN;FI;2;0;UEFA Nations League;England;0.6982
+2024-09-10;IE;GR;0;2;UEFA Nations League;Republic of Ireland;0.6982
+2024-09-10;LV;FO;1;0;UEFA Nations League;Latvia;0.6982
+2024-09-10;NM;AM;2;0;UEFA Nations League;North Macedonia;0.6982
+2024-09-10;AD;MT;0;1;UEFA Nations League;Andorra;0.6982
+2024-10-10;IT;BE;2;2;UEFA Nations League;Italy;0.7186
+2024-10-10;EN;GR;1;2;UEFA Nations League;England;0.7186
+2024-10-10;FI;IE;1;2;UEFA Nations League;Finland;0.7186
+2024-10-10;AT;KZ;4;0;UEFA Nations League;Austria;0.7186
+2024-10-10;NO;SI;3;0;UEFA Nations League;Norway;0.7186
+2024-10-10;LV;NM;0;3;UEFA Nations League;Latvia;0.7186
+2024-10-10;FO;AM;2;2;UEFA Nations League;Faroe Islands;0.7186
+2024-10-10;GI;SM;1;0;UEFA Nations League;Gibraltar;0.7186
+2024-10-10;MD;AD;2;0;UEFA Nations League;Moldova;0.7186
+2024-10-11;BA;DE;1;2;UEFA Nations League;Bosnia and Herzegovina;0.7193
+2024-10-11;HU;NL;1;1;UEFA Nations League;Hungary;0.7193
+2024-10-11;CZ;AL;2;0;UEFA Nations League;Czech Republic;0.7193
+2024-10-11;UA;GE;1;0;UEFA Nations League;Poland;0.7193
+2024-10-11;IS;WA;2;2;UEFA Nations League;Iceland;0.7193
+2024-10-11;TR;ME;1;0;UEFA Nations League;Turkey;0.7193
+2024-10-11;EE;AZ;3;1;UEFA Nations League;Estonia;0.7193
+2024-10-11;SK;SE;2;2;UEFA Nations League;Slovakia;0.7193
+2024-10-12;HR;SQ;2;1;UEFA Nations League;Croatia;0.72
+2024-10-12;PL;PT;1;3;UEFA Nations League;Poland;0.72
+2024-10-12;RS;CH;2;0;UEFA Nations League;Serbia;0.72
+2024-10-12;ES;DK;1;0;UEFA Nations League;Spain;0.72
+2024-10-12;LT;KO;1;2;UEFA Nations League;Lithuania;0.72
+2024-10-12;CY;RO;0;3;UEFA Nations League;Cyprus;0.72
+2024-10-12;BG;LU;0;0;UEFA Nations League;Bulgaria;0.72
+2024-10-12;BY;EI;0;0;UEFA Nations League;Hungary;0.72
+2024-10-13;AD;SM;2;0;Friendly;Andorra;0.4804
+2024-10-13;FI;EN;1;3;UEFA Nations League;Finland;0.7207
+2024-10-13;GR;IE;2;0;UEFA Nations League;Greece;0.7207
+2024-10-13;KZ;SI;0;1;UEFA Nations League;Kazakhstan;0.7207
+2024-10-13;AT;NO;5;1;UEFA Nations League;Austria;0.7207
+2024-10-13;FO;LV;1;1;UEFA Nations League;Faroe Islands;0.7207
+2024-10-13;AM;NM;0;2;UEFA Nations League;Armenia;0.7207
+2024-10-13;LI;GI;0;0;UEFA Nations League;Liechtenstein;0.7207
+2024-10-13;MT;MD;1;0;UEFA Nations League;Malta;0.7207
+2024-10-14;BE;FR;1;2;UEFA Nations League;Belgium;0.7213
+2024-10-14;BA;HU;0;2;UEFA Nations League;Bosnia and Herzegovina;0.7213
+2024-10-14;DE;NL;1;0;UEFA Nations League;Germany;0.7213
+2024-10-14;GE;AL;0;1;UEFA Nations League;Georgia;0.7213
+2024-10-14;UA;CZ;1;1;UEFA Nations League;Poland;0.7213
+2024-10-14;IS;TR;2;4;UEFA Nations League;Iceland;0.7213
+2024-10-14;WA;ME;1;0;UEFA Nations League;Wales;0.7213
+2024-10-14;AZ;SK;1;3;UEFA Nations League;Azerbaijan;0.7213
+2024-10-14;EE;SE;0;3;UEFA Nations League;Estonia;0.7213
+2024-10-15;SQ;PT;0;0;UEFA Nations League;Scotland;0.722
+2024-10-15;PL;HR;3;3;UEFA Nations League;Poland;0.722
+2024-10-15;ES;RS;3;0;UEFA Nations League;Spain;0.722
+2024-10-15;CH;DK;2;2;UEFA Nations League;Switzerland;0.722
+2024-10-15;KO;CY;3;0;UEFA Nations League;Kosovo;0.722
+2024-10-15;LT;RO;1;2;UEFA Nations League;Lithuania;0.722
+2024-10-15;EI;BG;5;0;UEFA Nations League;Northern Ireland;0.722
+2024-10-15;BY;LU;1;1;UEFA Nations League;Hungary;0.722
+2024-11-14;BE;IT;0;1;UEFA Nations League;Belgium;0.7431
+2024-11-14;IE;FI;1;0;UEFA Nations League;Republic of Ireland;0.7431
+2024-11-14;GR;EN;0;3;UEFA Nations League;Greece;0.7431
+2024-11-14;KZ;AT;0;2;UEFA Nations League;Kazakhstan;0.7431
+2024-11-14;SI;NO;1;4;UEFA Nations League;Slovenia;0.7431
+2024-11-14;NM;LV;1;0;UEFA Nations League;North Macedonia;0.7431
+2024-11-14;AM;FO;0;1;UEFA Nations League;Armenia;0.7431
+2024-11-14;MT;LI;2;0;Friendly;Malta;0.4954
+2024-11-15;PT;PL;5;1;UEFA Nations League;Portugal;0.7438
+2024-11-15;SQ;HR;1;0;UEFA Nations League;Scotland;0.7438
+2024-11-15;DK;ES;1;2;UEFA Nations League;Denmark;0.7438
+2024-11-15;CH;RS;1;1;UEFA Nations League;Switzerland;0.7438
+2024-11-15;CY;LT;2;1;UEFA Nations League;Cyprus;0.7438
+2024-11-15;RO;KO;3;0;UEFA Nations League;Romania;0.7438
+2024-11-15;EI;BY;2;0;UEFA Nations League;Northern Ireland;0.7438
+2024-11-15;LU;BG;0;1;UEFA Nations League;Luxembourg;0.7438
+2024-11-15;SM;GI;1;1;UEFA Nations League;San Marino;0.7438
+2024-11-16;DE;BA;7;0;UEFA Nations League;Germany;0.7445
+2024-11-16;NL;HU;4;0;UEFA Nations League;Netherlands;0.7445
+2024-11-16;AL;CZ;0;0;UEFA Nations League;Albania;0.7445
+2024-11-16;GE;UA;1;1;UEFA Nations League;Georgia;0.7445
+2024-11-16;ME;IS;0;2;UEFA Nations League;Montenegro;0.7445
+2024-11-16;TR;WA;0;0;UEFA Nations League;Turkey;0.7445
+2024-11-16;AZ;EE;0;0;UEFA Nations League;Azerbaijan;0.7445
+2024-11-16;SE;SK;2;1;UEFA Nations League;Sweden;0.7445
+2024-11-16;AD;MD;0;1;UEFA Nations League;Andorra;0.7445
+2024-11-17;IT;FR;1;3;UEFA Nations League;Italy;0.7452
+2024-11-17;EN;IE;5;0;UEFA Nations League;England;0.7452
+2024-11-17;FI;GR;0;2;UEFA Nations League;Finland;0.7452
+2024-11-17;NO;KZ;5;0;UEFA Nations League;Norway;0.7452
+2024-11-17;AT;SI;1;1;UEFA Nations League;Austria;0.7452
+2024-11-17;NM;FO;1;0;UEFA Nations League;North Macedonia;0.7452
+2024-11-17;LV;AM;1;2;UEFA Nations League;Latvia;0.7452
+2024-11-18;HR;PT;1;1;UEFA Nations League;Croatia;0.7459
+2024-11-18;PL;SQ;1;2;UEFA Nations League;Poland;0.7459
+2024-11-18;RS;DK;0;0;UEFA Nations League;Serbia;0.7459
+2024-11-18;ES;CH;3;2;UEFA Nations League;Spain;0.7459
+2024-11-18;KO;LT;1;0;UEFA Nations League;Kosovo;0.7459
+2024-11-18;RO;CY;4;1;UEFA Nations League;Romania;0.7459
+2024-11-18;LU;EI;2;2;UEFA Nations League;Luxembourg;0.7459
+2024-11-18;BG;BY;1;1;UEFA Nations League;Bulgaria;0.7459
+2024-11-18;LI;SM;1;3;UEFA Nations League;Liechtenstein;0.7459
+2024-11-19;BA;NL;1;1;UEFA Nations League;Bosnia and Herzegovina;0.7467
+2024-11-19;HU;DE;1;1;UEFA Nations League;Hungary;0.7467
+2024-11-19;AL;UA;1;2;UEFA Nations League;Albania;0.7467
+2024-11-19;CZ;GE;2;1;UEFA Nations League;Czech Republic;0.7467
+2024-11-19;WA;IS;4;1;UEFA Nations League;Wales;0.7467
+2024-11-19;ME;TR;3;1;UEFA Nations League;Montenegro;0.7467
+2024-11-19;SK;EE;1;0;UEFA Nations League;Slovakia;0.7467
+2024-11-19;SE;AZ;6;0;UEFA Nations League;Sweden;0.7467
+2024-11-19;MT;AD;0;0;UEFA Nations League;Malta;0.7467
+2024-11-19;GI;MD;1;1;Friendly;Gibraltar;0.4978
+2025-03-20;HR;FR;2;0;UEFA Nations League;Croatia;0.8385
+2025-03-20;DK;PT;1;0;UEFA Nations League;Denmark;0.8385
+2025-03-20;IT;DE;1;2;UEFA Nations League;Italy;0.8385
+2025-03-20;NL;ES;2;2;UEFA Nations League;Netherlands;0.8385
+2025-03-20;AT;RS;1;1;UEFA Nations League;Austria;0.8385
+2025-03-20;GR;SQ;0;1;UEFA Nations League;Greece;0.8385
+2025-03-20;TR;HU;3;1;UEFA Nations League;Turkey;0.8385
+2025-03-20;UA;BE;3;1;UEFA Nations League;Spain;0.8385
+2025-03-20;AM;GE;0;3;UEFA Nations League;Armenia;0.8385
+2025-03-20;BG;IE;1;2;UEFA Nations League;Bulgaria;0.8385
+2025-03-20;KO;IS;2;1;UEFA Nations League;Kosovo;0.8385
+2025-03-20;SK;SI;0;0;UEFA Nations League;Slovakia;0.8385
+2025-03-21;EI;CH;1;1;Friendly;Northern Ireland;0.5595
+2025-03-21;MT;FI;0;1;FIFA World Cup qualification;Malta;1.119
+2025-03-21;PL;LT;1;0;FIFA World Cup qualification;Poland;1.119
+2025-03-21;CY;SM;2;0;FIFA World Cup qualification;Cyprus;1.119
+2025-03-21;RO;BA;0;1;FIFA World Cup qualification;Romania;1.119
+2025-03-21;EN;AL;2;0;FIFA World Cup qualification;England;1.119
+2025-03-21;AD;LV;0;1;FIFA World Cup qualification;Andorra;1.119
+2025-03-22;LU;SE;1;0;Friendly;Luxembourg;0.56
+2025-03-22;MD;NO;0;5;FIFA World Cup qualification;Moldova;1.1201
+2025-03-22;LI;NM;0;3;FIFA World Cup qualification;Liechtenstein;1.1201
+2025-03-22;WA;KZ;3;1;FIFA World Cup qualification;Wales;1.1201
+2025-03-22;ME;GI;3;1;FIFA World Cup qualification;Montenegro;1.1201
+2025-03-22;CZ;FO;2;1;FIFA World Cup qualification;Czech Republic;1.1201
+2025-03-23;FR;HR;2;0;UEFA Nations League;France;0.8409
+2025-03-23;DE;IT;3;3;UEFA Nations League;Germany;0.8409
+2025-03-23;PT;DK;5;2;UEFA Nations League;Portugal;0.8409
+2025-03-23;ES;NL;3;3;UEFA Nations League;Spain;0.8409
+2025-03-23;BE;UA;3;0;UEFA Nations League;Belgium;0.8409
+2025-03-23;HU;TR;0;3;UEFA Nations League;Hungary;0.8409
+2025-03-23;SQ;GR;0;3;UEFA Nations League;Scotland;0.8409
+2025-03-23;RS;AT;2;0;UEFA Nations League;Serbia;0.8409
+2025-03-23;GE;AM;6;1;UEFA Nations League;Georgia;0.8409
+2025-03-23;IS;KO;1;3;UEFA Nations League;Spain;0.8409
+2025-03-23;IE;BG;2;1;UEFA Nations League;Republic of Ireland;0.8409
+2025-03-23;SI;SK;1;0;UEFA Nations League;Slovenia;0.8409
+2025-03-24;LT;FI;2;2;FIFA World Cup qualification;Lithuania;1.1222
+2025-03-24;PL;MT;2;0;FIFA World Cup qualification;Poland;1.1222
+2025-03-24;BA;CY;2;1;FIFA World Cup qualification;Bosnia and Herzegovina;1.1222
+2025-03-24;SM;RO;1;5;FIFA World Cup qualification;San Marino;1.1222
+2025-03-24;EN;LV;3;0;FIFA World Cup qualification;England;1.1222
+2025-03-24;AL;AD;3;0;FIFA World Cup qualification;Albania;1.1222
+2025-03-25;AZ;BY;0;2;Friendly;Azerbaijan;0.5617
+2025-03-25;SE;EI;5;1;Friendly;Sweden;0.5617
+2025-03-25;CH;LU;3;1;Friendly;Switzerland;0.5617
+2025-03-25;MD;EE;2;3;FIFA World Cup qualification;Moldova;1.1233
+2025-03-25;LI;KZ;0;2;FIFA World Cup qualification;Liechtenstein;1.1233
+2025-03-25;NM;WA;1;1;FIFA World Cup qualification;North Macedonia;1.1233
+2025-03-25;GI;CZ;0;4;FIFA World Cup qualification;Portugal;1.1233
+2025-03-25;ME;FO;1;0;FIFA World Cup qualification;Montenegro;1.1233
+2025-06-04;DE;PT;1;2;UEFA Nations League;Germany;0.9018
+2025-06-05;ES;FR;5;4;UEFA Nations League;Germany;0.9027
+2025-06-05;BY;KZ;4;1;Friendly;Belarus;0.6018
+2025-06-05;GE;FO;1;0;Friendly;Georgia;0.6018
+2025-06-06;BG;CY;2;2;Friendly;Bulgaria;0.6024
+2025-06-06;HU;SE;0;2;Friendly;Hungary;0.6024
+2025-06-06;KO;AM;5;2;Friendly;Kosovo;0.6024
+2025-06-06;LU;SI;0;1;Friendly;Luxembourg;0.6024
+2025-06-06;PL;MD;2;0;Friendly;Poland;0.6024
+2025-06-06;SQ;IS;1;3;Friendly;Scotland;0.6024
+2025-06-06;NO;IT;3;0;FIFA World Cup qualification;Norway;1.2047
+2025-06-06;WA;LI;3;0;FIFA World Cup qualification;Wales;1.2047
+2025-06-06;NM;BE;1;1;FIFA World Cup qualification;North Macedonia;1.2047
+2025-06-06;CZ;ME;2;0;FIFA World Cup qualification;Czech Republic;1.2047
+2025-06-06;GI;HR;0;7;FIFA World Cup qualification;Portugal;1.2047
+2025-06-07;DK;EI;2;1;Friendly;Denmark;0.6029
+2025-06-07;GR;SK;4;1;Friendly;Greece;0.6029
+2025-06-07;LV;AZ;0;0;Friendly;Latvia;0.6029
+2025-06-07;MT;LT;0;0;FIFA World Cup qualification;Malta;1.2059
+2025-06-07;FI;NL;0;2;FIFA World Cup qualification;Finland;1.2059
+2025-06-07;BA;SM;1;0;FIFA World Cup qualification;Bosnia and Herzegovina;1.2059
+2025-06-07;AT;RO;2;1;FIFA World Cup qualification;Austria;1.2059
+2025-06-07;AD;EN;0;1;FIFA World Cup qualification;Spain;1.2059
+2025-06-07;AL;RS;0;0;FIFA World Cup qualification;Albania;1.2059
+2025-06-08;DE;FR;0;2;UEFA Nations League;Germany;0.9053
+2025-06-08;PT;ES;2;2;UEFA Nations League;Germany;0.9053
+2025-06-09;LI;SQ;0;4;Friendly;Liechtenstein;0.6041
+2025-06-09;ME;AM;2;2;Friendly;Montenegro;0.6041
+2025-06-09;IT;MD;2;0;FIFA World Cup qualification;Italy;1.2082
+2025-06-09;EE;NO;0;1;FIFA World Cup qualification;Estonia;1.2082
+2025-06-09;KZ;NM;0;1;FIFA World Cup qualification;Kazakhstan;1.2082
+2025-06-09;BE;WA;4;3;FIFA World Cup qualification;Belgium;1.2082
+2025-06-09;FO;GI;2;1;FIFA World Cup qualification;Faroe Islands;1.2082
+2025-06-09;HR;CZ;5;1;FIFA World Cup qualification;Croatia;1.2082
+2025-06-10;AZ;HU;1;2;Friendly;Azerbaijan;0.6047
+2025-06-10;DK;LT;5;0;Friendly;Denmark;0.6047
+2025-06-10;GR;BG;4;0;Friendly;Greece;0.6047
+2025-06-10;LU;IE;0;0;Friendly;Luxembourg;0.6047
+2025-06-10;EI;IS;1;0;Friendly;Northern Ireland;0.6047
+2025-06-10;SI;BA;2;1;Friendly;Slovenia;0.6047
+2025-06-10;NL;MT;8;0;FIFA World Cup qualification;Netherlands;1.2093
+2025-06-10;FI;PL;2;1;FIFA World Cup qualification;Finland;1.2093
+2025-06-10;SM;AT;0;4;FIFA World Cup qualification;San Marino;1.2093
+2025-06-10;RO;CY;2;0;FIFA World Cup qualification;Romania;1.2093
+2025-06-10;RS;AD;3;0;FIFA World Cup qualification;Serbia;1.2093
+2025-06-10;LV;AL;1;1;FIFA World Cup qualification;Latvia;1.2093
+2025-06-10;BY;RU;1;4;Friendly;Belarus;0.6047
+2025-09-04;GI;AL;0;1;Friendly;Gibraltar;0.6566
+2025-09-04;NO;FI;1;0;Friendly;Norway;0.6566
+2025-09-04;LU;EI;1;3;FIFA World Cup qualification;Luxembourg;1.3132
+2025-09-04;SK;DE;2;0;FIFA World Cup qualification;Slovakia;1.3132
+2025-09-04;GE;TR;2;3;FIFA World Cup qualification;Georgia;1.3132
+2025-09-04;BG;ES;0;3;FIFA World Cup qualification;Bulgaria;1.3132
+2025-09-04;LT;MT;1;1;FIFA World Cup qualification;Lithuania;1.3132
+2025-09-04;NL;PL;1;1;FIFA World Cup qualification;Netherlands;1.3132
+2025-09-04;KZ;WA;0;1;FIFA World Cup qualification;Kazakhstan;1.3132
+2025-09-04;LI;BE;0;6;FIFA World Cup qualification;Liechtenstein;1.3132
+2025-09-05;SI;SE;2;2;FIFA World Cup qualification;Slovenia;1.3145
+2025-09-05;CH;KO;4;0;FIFA World Cup qualification;Switzerland;1.3145
+2025-09-05;DK;SQ;0;0;FIFA World Cup qualification;Denmark;1.3145
+2025-09-05;GR;BY;5;1;FIFA World Cup qualification;Greece;1.3145
+2025-09-05;IS;AZ;5;0;FIFA World Cup qualification;Iceland;1.3145
+2025-09-05;UA;FR;0;2;FIFA World Cup qualification;Poland;1.3145
+2025-09-05;IT;EE;5;0;FIFA World Cup qualification;Italy;1.3145
+2025-09-05;FO;HR;0;1;FIFA World Cup qualification;Faroe Islands;1.3145
+2025-09-05;ME;CZ;0;2;FIFA World Cup qualification;Montenegro;1.3145
+2025-09-06;IE;HU;2;2;FIFA World Cup qualification;Republic of Ireland;1.3157
+2025-09-06;AM;PT;0;5;FIFA World Cup qualification;Armenia;1.3157
+2025-09-06;AT;CY;1;0;FIFA World Cup qualification;Austria;1.3157
+2025-09-06;SM;BA;0;6;FIFA World Cup qualification;San Marino;1.3157
+2025-09-06;LV;RS;0;1;FIFA World Cup qualification;Latvia;1.3157
+2025-09-06;EN;AD;2;0;FIFA World Cup qualification;England;1.3157
+2025-09-07;DE;EI;3;1;FIFA World Cup qualification;Germany;1.317
+2025-09-07;LU;SK;0;1;FIFA World Cup qualification;Luxembourg;1.317
+2025-09-07;GE;BG;3;0;FIFA World Cup qualification;Georgia;1.317
+2025-09-07;TR;ES;0;6;FIFA World Cup qualification;Turkey;1.317
+2025-09-07;LT;NL;2;3;FIFA World Cup qualification;Lithuania;1.317
+2025-09-07;PL;FI;3;1;FIFA World Cup qualification;Poland;1.317
+2025-09-07;NM;LI;5;0;FIFA World Cup qualification;North Macedonia;1.317
+2025-09-07;BE;KZ;6;0;FIFA World Cup qualification;Belgium;1.317
+2025-09-08;KO;SE;2;0;FIFA World Cup qualification;Kosovo;1.3183
+2025-09-08;CH;SI;3;0;FIFA World Cup qualification;Switzerland;1.3183
+2025-09-08;BY;SQ;0;2;FIFA World Cup qualification;Hungary;1.3183
+2025-09-08;GR;DK;0;3;FIFA World Cup qualification;Greece;1.3183
+2025-09-08;HR;ME;4;0;FIFA World Cup qualification;Croatia;1.3183
+2025-09-08;GI;FO;0;1;FIFA World Cup qualification;Gibraltar;1.3183
+2025-09-09;EE;AD;0;0;Friendly;Estonia;0.6598
+2025-09-09;MT;SM;3;1;Friendly;Malta;0.6598
+2025-09-09;AZ;UA;1;1;FIFA World Cup qualification;Azerbaijan;1.3195
+2025-09-09;FR;IS;2;1;FIFA World Cup qualification;France;1.3195
+2025-09-09;AM;IE;2;1;FIFA World Cup qualification;Armenia;1.3195
+2025-09-09;HU;PT;2;3;FIFA World Cup qualification;Hungary;1.3195
+2025-09-09;BA;AT;1;2;FIFA World Cup qualification;Bosnia and Herzegovina;1.3195
+2025-09-09;CY;RO;2;2;FIFA World Cup qualification;Cyprus;1.3195
+2025-09-09;NO;MD;11;1;FIFA World Cup qualification;Norway;1.3195
+2025-09-09;AL;LV;1;0;FIFA World Cup qualification;Albania;1.3195
+2025-09-09;RS;EN;0;5;FIFA World Cup qualification;Serbia;1.3195
+2025-10-09;EN;WA;3;0;Friendly;England;0.679
+2025-10-09;RO;MD;2;1;Friendly;Romania;0.679
+2025-10-09;SQ;GR;3;1;FIFA World Cup qualification;Scotland;1.358
+2025-10-09;BY;DK;0;6;FIFA World Cup qualification;Hungary;1.358
+2025-10-09;MT;NL;0;4;FIFA World Cup qualification;Malta;1.358
+2025-10-09;FI;LT;2;1;FIFA World Cup qualification;Finland;1.358
+2025-10-09;AT;SM;10;0;FIFA World Cup qualification;Austria;1.358
+2025-10-09;CY;BA;2;2;FIFA World Cup qualification;Cyprus;1.358
+2025-10-09;FO;ME;4;0;FIFA World Cup qualification;Faroe Islands;1.358
+2025-10-09;CZ;HR;0;0;FIFA World Cup qualification;Czech Republic;1.358
+2025-10-10;EI;SK;2;0;FIFA World Cup qualification;Northern Ireland;1.3593
+2025-10-10;DE;LU;4;0;FIFA World Cup qualification;Germany;1.3593
+2025-10-10;KO;SI;0;0;FIFA World Cup qualification;Kosovo;1.3593
+2025-10-10;SE;CH;0;2;FIFA World Cup qualification;Sweden;1.3593
+2025-10-10;IS;UA;3;5;FIFA World Cup qualification;Iceland;1.3593
+2025-10-10;FR;AZ;3;0;FIFA World Cup qualification;France;1.3593
+2025-10-10;KZ;LI;4;0;FIFA World Cup qualification;Kazakhstan;1.3593
+2025-10-10;BE;NM;0;0;FIFA World Cup qualification;Belgium;1.3593
+2025-10-11;ES;GE;2;0;FIFA World Cup qualification;Spain;1.3606
+2025-10-11;BG;TR;1;6;FIFA World Cup qualification;Bulgaria;1.3606
+2025-10-11;HU;AM;2;0;FIFA World Cup qualification;Hungary;1.3606
+2025-10-11;PT;IE;1;0;FIFA World Cup qualification;Portugal;1.3606
+2025-10-11;EE;IT;1;3;FIFA World Cup qualification;Estonia;1.3606
+2025-10-11;LV;AD;2;2;FIFA World Cup qualification;Latvia;1.3606
+2025-10-11;RS;AL;0;1;FIFA World Cup qualification;Serbia;1.3606
+2025-10-12;MT;BA;1;4;Friendly;Malta;0.681
+2025-10-12;SQ;BY;2;1;FIFA World Cup qualification;Scotland;1.3619
+2025-10-12;DK;GR;3;1;FIFA World Cup qualification;Denmark;1.3619
+2025-10-12;NL;FI;4;0;FIFA World Cup qualification;Netherlands;1.3619
+2025-10-12;LT;PL;0;2;FIFA World Cup qualification;Lithuania;1.3619
+2025-10-12;SM;CY;0;4;FIFA World Cup qualification;San Marino;1.3619
+2025-10-12;RO;AT;1;0;FIFA World Cup qualification;Romania;1.3619
+2025-10-12;FO;CZ;2;1;FIFA World Cup qualification;Faroe Islands;1.3619
+2025-10-12;HR;GI;3;0;FIFA World Cup qualification;Croatia;1.3619
+2025-10-13;ME;LI;2;1;Friendly;Montenegro;0.6816
+2025-10-13;EI;DE;0;1;FIFA World Cup qualification;Northern Ireland;1.3632
+2025-10-13;SK;LU;2;0;FIFA World Cup qualification;Slovakia;1.3632
+2025-10-13;SI;CH;0;0;FIFA World Cup qualification;Slovenia;1.3632
+2025-10-13;SE;KO;0;1;FIFA World Cup qualification;Sweden;1.3632
+2025-10-13;IS;FR;2;2;FIFA World Cup qualification;Iceland;1.3632
+2025-10-13;UA;AZ;2;1;FIFA World Cup qualification;Poland;1.3632
+2025-10-13;WA;BE;2;4;FIFA World Cup qualification;Wales;1.3632
+2025-10-13;NM;KZ;1;1;FIFA World Cup qualification;North Macedonia;1.3632
+2025-10-14;ES;BG;4;0;FIFA World Cup qualification;Spain;1.3645
+2025-10-14;TR;GE;4;1;FIFA World Cup qualification;Turkey;1.3645
+2025-10-14;PT;HU;2;2;FIFA World Cup qualification;Portugal;1.3645
+2025-10-14;IE;AM;1;0;FIFA World Cup qualification;Republic of Ireland;1.3645
+2025-10-14;EE;MD;1;1;FIFA World Cup qualification;Estonia;1.3645
+2025-10-14;AD;RS;1;3;FIFA World Cup qualification;Andorra;1.3645
+2025-10-14;LV;EN;0;5;FIFA World Cup qualification;Latvia;1.3645
+2025-11-13;CZ;SM;1;0;Friendly;Czech Republic;0.7022
+2025-11-13;NM;LV;0;0;Friendly;North Macedonia;0.7022
+2025-11-13;FR;UA;4;0;FIFA World Cup qualification;France;1.4043
+2025-11-13;AZ;IS;0;2;FIFA World Cup qualification;Azerbaijan;1.4043
+2025-11-13;IE;PT;2;0;FIFA World Cup qualification;Republic of Ireland;1.4043
+2025-11-13;AM;HU;0;1;FIFA World Cup qualification;Armenia;1.4043
+2025-11-13;NO;EE;4;1;FIFA World Cup qualification;Norway;1.4043
+2025-11-13;MD;IT;0;2;FIFA World Cup qualification;Moldova;1.4043
+2025-11-13;EN;RS;2;0;FIFA World Cup qualification;England;1.4043
+2025-11-13;AD;AL;0;1;FIFA World Cup qualification;Andorra;1.4043
+2025-11-14;LU;DE;0;2;FIFA World Cup qualification;Luxembourg;1.4057
+2025-11-14;SK;EI;1;0;FIFA World Cup qualification;Slovakia;1.4057
+2025-11-14;FI;MT;0;1;FIFA World Cup qualification;Finland;1.4057
+2025-11-14;PL;NL;1;1;FIFA World Cup qualification;Poland;1.4057
+2025-11-14;HR;FO;3;1;FIFA World Cup qualification;Croatia;1.4057
+2025-11-14;GI;ME;1;2;FIFA World Cup qualification;Gibraltar;1.4057
+2025-11-15;SI;KO;0;2;FIFA World Cup qualification;Slovenia;1.407
+2025-11-15;CH;SE;4;1;FIFA World Cup qualification;Switzerland;1.407
+2025-11-15;DK;BY;2;2;FIFA World Cup qualification;Denmark;1.407
+2025-11-15;GR;SQ;3;2;FIFA World Cup qualification;Greece;1.407
+2025-11-15;TR;BG;2;0;FIFA World Cup qualification;Turkey;1.407
+2025-11-15;GE;ES;0;4;FIFA World Cup qualification;Georgia;1.407
+2025-11-15;CY;AT;0;2;FIFA World Cup qualification;Cyprus;1.407
+2025-11-15;BA;RO;3;1;FIFA World Cup qualification;Bosnia and Herzegovina;1.407
+2025-11-15;LI;WA;0;1;FIFA World Cup qualification;Liechtenstein;1.407
+2025-11-15;KZ;BE;1;1;FIFA World Cup qualification;Kazakhstan;1.407
+2025-11-16;UA;IS;2;0;FIFA World Cup qualification;Poland;1.4084
+2025-11-16;AZ;FR;1;3;FIFA World Cup qualification;Azerbaijan;1.4084
+2025-11-16;PT;AM;9;1;FIFA World Cup qualification;Portugal;1.4084
+2025-11-16;HU;IE;2;3;FIFA World Cup qualification;Hungary;1.4084
+2025-11-16;IT;NO;1;4;FIFA World Cup qualification;Italy;1.4084
+2025-11-16;AL;EN;0;2;FIFA World Cup qualification;Albania;1.4084
+2025-11-16;RS;LV;2;1;FIFA World Cup qualification;Serbia;1.4084
+2025-11-17;FI;AD;4;0;Friendly;Finland;0.7049
+2025-11-17;EI;LU;1;0;FIFA World Cup qualification;Northern Ireland;1.4097
+2025-11-17;DE;SK;6;0;FIFA World Cup qualification;Germany;1.4097
+2025-11-17;MT;PL;2;3;FIFA World Cup qualification;Malta;1.4097
+2025-11-17;NL;LT;4;0;FIFA World Cup qualification;Netherlands;1.4097
+2025-11-17;CZ;GI;6;0;FIFA World Cup qualification;Czech Republic;1.4097
+2025-11-17;ME;HR;2;3;FIFA World Cup qualification;Montenegro;1.4097
+2025-11-18;CY;EE;2;4;Friendly;Cyprus;0.7055
+2025-11-18;FO;KZ;1;0;Friendly;Croatia;0.7055
+2025-11-18;KO;CH;1;1;FIFA World Cup qualification;Kosovo;1.4111
+2025-11-18;SE;SI;1;1;FIFA World Cup qualification;Sweden;1.4111
+2025-11-18;SQ;DK;4;2;FIFA World Cup qualification;Scotland;1.4111
+2025-11-18;BY;GR;0;0;FIFA World Cup qualification;Hungary;1.4111
+2025-11-18;ES;TR;2;2;FIFA World Cup qualification;Spain;1.4111
+2025-11-18;BG;GE;2;1;FIFA World Cup qualification;Bulgaria;1.4111
+2025-11-18;AT;BA;1;1;FIFA World Cup qualification;Austria;1.4111
+2025-11-18;RO;SM;7;1;FIFA World Cup qualification;Romania;1.4111
+2025-11-18;WA;NM;7;1;FIFA World Cup qualification;Wales;1.4111
+2025-11-18;BE;LI;7;0;FIFA World Cup qualification;Belgium;1.4111
+2026-03-26;CY;BY;0;1;Friendly;Cyprus;0.7976
+2026-03-26;MD;LT;0;2;Friendly;Moldova;0.7976
+2026-03-26;IT;EI;2;0;FIFA World Cup qualification;Italy;1.5952
+2026-03-26;WA;BA;1;1;FIFA World Cup qualification;Wales;1.5952
+2026-03-26;PL;AL;2;1;FIFA World Cup qualification;Poland;1.5952
+2026-03-26;UA;SE;1;3;FIFA World Cup qualification;Spain;1.5952
+2026-03-26;SK;KO;3;4;FIFA World Cup qualification;Slovakia;1.5952
+2026-03-26;TR;RO;1;0;FIFA World Cup qualification;Turkey;1.5952
+2026-03-26;CZ;IE;2;2;FIFA World Cup qualification;Czech Republic;1.5952
+2026-03-26;DK;NM;4;0;FIFA World Cup qualification;Denmark;1.5952
+2026-03-27;ME;AD;2;0;Friendly;Montenegro;0.7984
+2026-03-27;NL;NO;2;1;Friendly;Netherlands;0.7984
+2026-03-27;ES;RS;3;0;Friendly;Spain;0.7984
+2026-03-27;CH;DE;3;4;Friendly;Switzerland;0.7984
+2026-03-28;HU;SI;1;0;Friendly;Hungary;0.7991
+2026-03-28;SM;FO;1;2;Friendly;San Marino;0.7991
+2026-03-29;AM;BY;1;2;Friendly;Armenia;0.7999
+2026-03-29;LT;GE;0;2;Friendly;Lithuania;0.7999
+2026-03-30;CY;MD;3;2;Friendly;Cyprus;0.8007
+2026-03-31;HU;GR;0;0;Friendly;Hungary;0.8014
+2026-03-31;ME;SI;2;3;Friendly;Montenegro;0.8014
+2026-03-31;NO;CH;0;0;Friendly;Norway;0.8014
+2026-03-31;IE;NM;0;0;Friendly;Republic of Ireland;0.8014
+2026-03-31;SM;AD;0;0;Friendly;San Marino;0.8014
+2026-03-31;SK;RO;2;0;Friendly;Slovakia;0.8014
+2026-03-31;UA;AL;1;0;Friendly;Spain;0.8014
+2026-03-31;WA;EI;1;1;Friendly;Wales;0.8014
+2026-03-31;BA;IT;1;1;FIFA World Cup qualification;Bosnia and Herzegovina;1.6029
+2026-03-31;SE;PL;3;2;FIFA World Cup qualification;Sweden;1.6029
+2026-03-31;KO;TR;0;1;FIFA World Cup qualification;Kosovo;1.6029
+2026-03-31;CZ;DK;2;2;FIFA World Cup qualification;Czech Republic;1.6029
+2026-05-29;BA;NM;0;0;Friendly;Bosnia and Herzegovina;0.848
+2026-05-31;CZ;KO;2;1;Friendly;Czech Republic;0.8497
+2026-05-31;DE;FI;4;0;Friendly;Germany;0.8497
+2026-05-31;PL;UA;0;2;Friendly;Poland;0.8497
+2026-06-01;BG;ME;0;1;Friendly;Bulgaria;0.8505
+2026-06-01;NO;SE;3;1;Friendly;Norway;0.8505
+2026-06-01;SK;MT;2;1;Friendly;Slovakia;0.8505
+2026-06-01;TR;NM;4;0;Friendly;Turkey;0.8505
+2026-06-02;HR;BE;0;2;Friendly;Croatia;0.8513
+2026-06-02;GE;RO;1;1;Friendly;Georgia;0.8513
+2026-06-03;LU;IT;0;1;Friendly;Luxembourg;0.8521
+2026-06-04;AD;LI;2;0;Friendly;Andorra;0.8529
+2026-06-04;SI;CY;1;1;Friendly;Slovenia;0.8529
+2026-06-04;SE;GR;2;2;Friendly;Sweden;0.8529
+2026-06-05;AZ;MT;0;2;Friendly;Hungary;0.8538
+2026-06-05;HU;FI;2;1;Friendly;Hungary;0.8538
+2026-06-05;MD;BG;2;2;Friendly;Moldova;0.8538
+2026-06-05;SK;ME;2;2;Friendly;Slovakia;0.8538
+2026-06-06;AL;LU;0;1;Friendly;Albania;0.8546
+2026-06-06;AM;KZ;1;1;Friendly;Armenia;0.8546
+2026-06-06;RO;WA;2;1;Friendly;Romania;0.8546
+2026-06-06;LT;LV;1;1;Baltic Cup;Lithuania;1.0255
+2026-06-06;EE;FO;1;0;Baltic Cup;Estonia;1.0255
+2026-06-07;HR;SI;2;1;Friendly;Croatia;0.8554
+2026-06-07;GR;IT;0;1;Friendly;Greece;0.8554
+2026-06-07;KO;AD;3;0;Friendly;Kosovo;0.8554
+2026-06-07;LI;CY;0;2;Friendly;Liechtenstein;0.8554
+2026-06-07;DK;UA;2;1;Friendly;Denmark;0.8554
+2026-06-08;FR;EI;3;1;Friendly;France;0.8562
+2026-06-09;AM;MD;1;1;Friendly;Armenia;0.857
+2026-06-09;AZ;SM;2;1;Friendly;Hungary;0.857
+2026-06-09;HU;KZ;3;1;Friendly;Hungary;0.857
+2026-06-09;LV;FO;0;1;Baltic Cup;Latvia;1.0284
+2026-06-09;EE;LT;1;0;Baltic Cup;Estonia;1.0284
+2026-06-17;EN;HR;4;2;FIFA World Cup;United States;2.5909
+2026-06-18;CH;BA;4;1;FIFA World Cup;United States;2.5934
+2026-06-20;NL;SE;5;1;FIFA World Cup;United States;2.5983
+2026-06-26;NO;FR;1;4;FIFA World Cup;United States;2.6133
+2026-06-30;FR;SE;3;0;FIFA World Cup;United States;2.6234
+2026-07-02;ES;AT;3;0;FIFA World Cup;United States;2.6284
+2026-07-02;PT;HR;2;1;FIFA World Cup;Canada;2.6284
+2026-07-06;PT;ES;0;1;FIFA World Cup;United States;2.6385
+2026-07-10;ES;BE;2;1;FIFA World Cup;United States;2.6486
+2026-07-11;NO;EN;1;2;FIFA World Cup;United States;2.6512
+2026-07-14;FR;ES;0;2;FIFA World Cup;United States;2.6588
+2026-07-18;FR;EN;4;6;FIFA World Cup;United States;2.669
+2026-09-24;NL;DE;1;1;UEFA Nations League;Netherlands;1.4244
+2026-09-24;RS;GR;1;2;UEFA Nations League;Serbia;1.4244
+2026-09-24;PT;WA;1;0;UEFA Nations League;Portugal;1.4244
+2026-09-24;NO;DK;3;2;UEFA Nations League;Norway;1.4244
+2026-09-24;KO;IE;1;0;UEFA Nations League;Kosovo;1.4244
+2026-09-24;AD;MT;1;2;UEFA Nations League;Andorra;1.4244
+2026-09-24;LI;LT;0;2;UEFA Nations League;Liechtenstein;1.4244
+2026-09-25;IT;BE;0;2;UEFA Nations League;Italy;1.4257
+2026-09-25;TR;FR;0;1;UEFA Nations League;Turkey;1.4257
+2026-09-25;GE;EI;0;1;UEFA Nations League;Georgia;1.4257
+2026-09-25;HU;UA;0;1;UEFA Nations League;Hungary;1.4257
+2026-09-25;PL;BA;0;0;UEFA Nations League;Poland;1.4257
+2026-09-25;SE;RO;2;1;UEFA Nations League;Sweden;1.4257
+2026-09-25;AM;LV;2;0;UEFA Nations League;Armenia;1.4257
+2026-09-25;ME;CY;2;1;UEFA Nations League;Montenegro;1.4257
+2026-09-26;EN;ES;2;3;UEFA Nations League;England;1.4271
+2026-09-26;CZ;HR;1;2;UEFA Nations League;Czech Republic;1.4271
+2026-09-26;SI;SQ;0;0;UEFA Nations League;Slovenia;1.4271
+2026-09-26;NM;CH;0;3;UEFA Nations League;North Macedonia;1.4271
+2026-09-26;SM;FI;0;7;UEFA Nations League;San Marino;1.4271
+2026-09-26;AL;BY;2;0;UEFA Nations League;Albania;1.4271
+2026-09-26;FO;KZ;1;1;UEFA Nations League;Faroe Islands;1.4271
+2026-09-26;SK;MD;2;0;UEFA Nations League;Slovakia;1.4271
+2026-09-26;IS;EE;1;1;UEFA Nations League;Iceland;1.4271
+2026-09-26;BG;LU;1;2;UEFA Nations League;Bulgaria;1.4271
+2026-09-27;MT;LI;2;0;Friendly;Malta;0.9523
+2026-09-27;RS;NL;1;2;UEFA Nations League;Serbia;1.4285
+2026-09-27;DE;GR;0;1;UEFA Nations League;Germany;1.4285
+2026-09-27;DK;WA;2;0;UEFA Nations League;Denmark;1.4285
+2026-09-27;NO;PT;1;2;UEFA Nations League;Norway;1.4285
+2026-09-27;AT;KO;3;1;UEFA Nations League;Austria;1.4285
+2026-09-27;GI;AD;0;0;UEFA Nations League;Gibraltar;1.4285
+2026-09-27;LT;AZ;1;1;UEFA Nations League;Lithuania;1.4285
+2026-09-28;BE;FR;0;1;UEFA Nations League;Belgium;1.4298
+2026-09-28;TR;IT;1;4;UEFA Nations League;Turkey;1.4298
+2026-09-28;EI;HU;0;0;UEFA Nations League;Northern Ireland;1.4298
+2026-09-28;GE;UA;0;0;UEFA Nations League;Georgia;1.4298
+2026-09-28;SE;PL;3;1;UEFA Nations League;Sweden;1.4298
+2026-09-28;RO;BA;2;4;UEFA Nations League;Romania;1.4298
+2026-09-28;LV;CY;0;0;UEFA Nations League;Latvia;1.4298
+2026-09-28;AM;ME;2;3;UEFA Nations League;Armenia;1.4298
+2026-09-29;CZ;EN;0;2;UEFA Nations League;Czech Republic;1.4312
+2026-09-29;ES;HR;4;1;UEFA Nations League;Spain;1.4312
+2026-09-29;SQ;CH;0;3;UEFA Nations League;Scotland;1.4312
+2026-09-29;SI;NM;2;0;UEFA Nations League;Slovenia;1.4312
+2026-09-29;FI;BY;0;0;UEFA Nations League;Finland;1.4312
+2026-09-29;SM;AL;0;3;UEFA Nations League;San Marino;1.4312
+2026-09-29;MD;FO;1;1;UEFA Nations League;Moldova;1.4312
+2026-09-29;SK;KZ;2;1;UEFA Nations League;Slovakia;1.4312
+2026-09-29;LU;IS;0;3;UEFA Nations League;Luxembourg;1.4312
+2026-09-29;BG;EE;0;0;UEFA Nations League;Bulgaria;1.4312
+2026-09-30;LT;AD;3;0;Friendly;Lithuania;0.955
+2026-10-01;DE;RS;2;0;UEFA Nations League;Germany;1.4339
+2026-10-01;GR;NL;2;2;UEFA Nations League;Greece;1.4339
+2026-10-01;WA;NO;2;1;UEFA Nations League;Wales;1.4339
+2026-10-01;DK;PT;2;4;UEFA Nations League;Denmark;1.4339
+2026-10-01;IE;AT;2;2;UEFA Nations League;Republic of Ireland;1.4339
+2026-10-01;MT;GI;1;1;UEFA Nations League;Malta;1.4339
+2026-10-01;AZ;LI;0;0;UEFA Nations League;Azerbaijan;1.4339
+2026-10-02;BE;TR;3;0;UEFA Nations League;Belgium;1.4353
+2026-10-02;FR;IT;1;1;UEFA Nations League;France;1.4353
+2026-10-02;HU;GE;1;0;UEFA Nations League;Hungary;1.4353
+2026-10-02;UA;EI;0;3;UEFA Nations League;Slovakia;1.4353
+2026-10-02;BA;SE;1;1;UEFA Nations League;Bosnia and Herzegovina;1.4353
+2026-10-02;PL;RO;6;0;UEFA Nations League;Poland;1.4353
+2026-10-02;CY;AM;2;0;UEFA Nations League;Cyprus;1.4353
+2026-10-02;LV;ME;1;2;UEFA Nations League;Latvia;1.4353
+2026-10-02;KZ;MD;1;2;UEFA Nations League;Kazakhstan;1.4353
+2026-10-02;FO;SK;1;1;UEFA Nations League;Faroe Islands;1.4353
+2026-10-03;HR;EN;0;7;UEFA Nations League;Croatia;1.4367
+2026-10-03;ES;CZ;3;1;UEFA Nations League;Spain;1.4367
+2026-10-03;NM;SQ;0;2;UEFA Nations League;North Macedonia;1.4367
+2026-10-03;CH;SI;2;1;UEFA Nations League;Switzerland;1.4367
+2026-10-03;FI;AL;2;1;UEFA Nations League;Finland;1.4367
+2026-10-03;BY;SM;4;0;UEFA Nations League;Hungary;1.4367
+2026-10-03;IS;BG;3;0;UEFA Nations League;Iceland;1.4367
+2026-10-03;EE;LU;1;0;UEFA Nations League;Estonia;1.4367
+2026-10-04;NL;RS;2;1;UEFA Nations League;Netherlands;1.4381
+2026-10-04;GR;DE;0;0;UEFA Nations League;Greece;1.4381
+2026-10-04;PT;NO;2;1;UEFA Nations League;Portugal;1.4381
+2026-10-04;WA;DK;0;1;UEFA Nations League;Wales;1.4381
+2026-10-04;KO;AT;1;1;UEFA Nations League;Kosovo;1.4381
+2026-10-04;MT;AD;1;0;UEFA Nations League;Malta;1.4381
+2026-10-04;AZ;LT;1;0;UEFA Nations League;Azerbaijan;1.4381
+2026-10-05;LI;GI;0;2;Friendly;Liechtenstein;0.9596
+2026-10-05;FR;BE;4;1;UEFA Nations League;France;1.4394
+2026-10-05;IT;TR;3;1;UEFA Nations League;Italy;1.4394
+2026-10-05;EI;GE;0;0;UEFA Nations League;Northern Ireland;1.4394
+2026-10-05;UA;HU;1;2;UEFA Nations League;Slovakia;1.4394
+2026-10-05;BA;PL;1;0;UEFA Nations League;Bosnia and Herzegovina;1.4394
+2026-10-05;RO;SE;0;1;UEFA Nations League;Romania;1.4394
+2026-10-05;CY;LV;2;1;UEFA Nations League;Cyprus;1.4394
+2026-10-05;ME;AM;0;0;UEFA Nations League;Montenegro;1.4394
+2026-10-06;EN;CZ;3;0;UEFA Nations League;England;1.4408
+2026-10-06;HR;ES;1;2;UEFA Nations League;Croatia;1.4408
+2026-10-06;SQ;SI;1;2;UEFA Nations League;Scotland;1.4408
+2026-10-06;CH;NM;3;0;UEFA Nations League;Switzerland;1.4408
+2026-10-06;AL;SM;2;1;UEFA Nations League;Albania;1.4408
+2026-10-06;BY;FI;1;0;UEFA Nations League;Hungary;1.4408
+2026-10-06;KZ;FO;2;2;UEFA Nations League;Kazakhstan;1.4408
+2026-10-06;MD;SK;0;4;UEFA Nations League;Moldova;1.4408
+2026-10-06;LU;BG;0;2;UEFA Nations League;Luxembourg;1.4408
+2026-10-06;EE;IS;0;0;UEFA Nations League;Estonia;1.4408
+2026-11-12;TR;BE;1;2;UEFA Nations League;Turkey;1.4928
+2026-11-12;IT;FR;3;1;UEFA Nations League;Italy;1.4928
+2026-11-12;EN;HR;2;1;UEFA Nations League;England;1.4928
+2026-11-12;CZ;ES;0;2;UEFA Nations League;Czech Republic;1.4928
+2026-11-12;AL;FI;2;0;UEFA Nations League;Albania;1.4928
+2026-11-12;SM;BY;0;2;UEFA Nations League;San Marino;1.4928
+2026-11-12;ME;LV;2;1;UEFA Nations League;Montenegro;1.4928
+2026-11-12;AM;CY;1;1;UEFA Nations League;Armenia;1.4928
+2026-11-13;NL;GR;7;0;UEFA Nations League;Netherlands;1.4943
+2026-11-13;RS;DE;1;3;UEFA Nations League;Serbia;1.4943
+2026-11-13;SQ;NM;2;1;UEFA Nations League;Scotland;1.4943
+2026-11-13;SI;CH;0;0;UEFA Nations League;Slovenia;1.4943
+2026-11-13;SK;FO;2;2;UEFA Nations League;Slovakia;1.4943
+2026-11-13;MD;KZ;2;1;UEFA Nations League;Moldova;1.4943
+2026-11-13;LU;EE;0;1;UEFA Nations League;Luxembourg;1.4943
+2026-11-13;BG;IS;0;5;UEFA Nations League;Bulgaria;1.4943
+2026-11-13;AD;GI;2;0;UEFA Nations League;Andorra;1.4943
+2026-11-13;LI;AZ;0;1;UEFA Nations League;Liechtenstein;1.4943
+2026-11-14;NO;WA;3;1;UEFA Nations League;Norway;1.4957
+2026-11-14;PT;DK;1;4;UEFA Nations League;Portugal;1.4957
+2026-11-14;EI;UA;1;0;UEFA Nations League;Northern Ireland;1.4957
+2026-11-14;GE;HU;0;2;UEFA Nations League;Georgia;1.4957
+2026-11-14;AT;IE;1;0;UEFA Nations League;Austria;1.4957
+2026-11-14;SE;BA;3;2;UEFA Nations League;Sweden;1.4957
+2026-11-14;RO;PL;2;1;UEFA Nations League;Romania;1.4957
+2026-11-15;BE;IT;4;1;UEFA Nations League;Belgium;1.4971
+2026-11-15;FR;TR;2;1;UEFA Nations League;France;1.4971
+2026-11-15;HR;CZ;2;1;UEFA Nations League;Croatia;1.4971
+2026-11-15;ES;EN;2;3;UEFA Nations League;Spain;1.4971
+2026-11-15;BY;AL;0;2;UEFA Nations League;Hungary;1.4971
+2026-11-15;FI;SM;7;2;UEFA Nations League;Finland;1.4971
+2026-11-15;CY;ME;1;4;UEFA Nations League;Cyprus;1.4971
+2026-11-15;LV;AM;0;0;UEFA Nations League;Latvia;1.4971
+2026-11-16;AD;AZ;1;3;Friendly;Andorra;0.999
+2026-11-16;DE;NL;5;0;UEFA Nations League;Germany;1.4986
+2026-11-16;GR;RS;1;0;UEFA Nations League;Greece;1.4986
+2026-11-16;NM;SI;0;3;UEFA Nations League;North Macedonia;1.4986
+2026-11-16;CH;SQ;4;0;UEFA Nations League;Switzerland;1.4986
+2026-11-16;FO;MD;1;0;UEFA Nations League;Faroe Islands;1.4986
+2026-11-16;KZ;SK;2;2;UEFA Nations League;Kazakhstan;1.4986
+2026-11-16;IS;LU;3;0;UEFA Nations League;Iceland;1.4986
+2026-11-16;EE;BG;2;1;UEFA Nations League;Estonia;1.4986
+2026-11-16;GI;MT;1;1;UEFA Nations League;Gibraltar;1.4986
+2026-11-16;LT;LI;2;1;UEFA Nations League;Lithuania;1.4986
+2026-11-17;WA;PT;2;3;UEFA Nations League;Wales;1.5
+2026-11-17;DK;NO;2;3;UEFA Nations League;Denmark;1.5
+2026-11-17;HU;EI;1;1;UEFA Nations League;Hungary;1.5
+2026-11-17;UA;GE;1;0;UEFA Nations League;Slovakia;1.5
+2026-11-17;IE;KO;3;0;UEFA Nations League;Republic of Ireland;1.5
+2026-11-17;BA;RO;2;1;UEFA Nations League;Bosnia and Herzegovina;1.5
+2026-11-17;PL;SE;1;1;UEFA Nations League;Poland;1.5
