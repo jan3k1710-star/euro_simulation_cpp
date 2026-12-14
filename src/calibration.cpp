@@ -14,6 +14,9 @@ double eloExpectedScore(double eloDiff) {
 void runCalibration(int matchesPerRow, std::mt19937_64& rng) {
     std::vector<int> eloDiffs = {0, 100, 200, 300, 400, 600};
 
+    std::cout << "Kalibracja (" << matchesPerRow << " meczow na wiersz)\n\n";
+    std::cout << "roznica golA golB wygr remis przegr wynikSym wynikElo\n";
+
     for (int diff : eloDiffs) {
         Team strong;
         strong.code = "A";

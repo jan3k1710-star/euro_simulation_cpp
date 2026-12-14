@@ -11,7 +11,14 @@
 void printMatch(const std::vector<Team>& teams, const MatchResult& match) {
     std::cout << teams[match.home].code << " "
               << match.homeGoals << ":" << match.awayGoals << " "
-              << teams[match.away].code << '\n';
+              << teams[match.away].code;
+
+    if (match.penalties) {
+        std::cout << " (po dogrywce, karne wygrywa " << teams[match.winner].code << ")";
+    } else if (match.extraTime) {
+        std::cout << " (po dogrywce)";
+    }
+    std::cout << '\n';
 }
 
 int main(int argc, char* argv[]) {
@@ -39,17 +46,35 @@ int main(int argc, char* argv[]) {
     runCalibration(100000, rng);
     std::cout << '\n';
 
-    int spain = teamIndex.at("ES");
     int poland = teamIndex.at("PL");
+    int wales = teamIndex.at("WA");
 
-    std::cout << std::fixed << std::setprecision(2);
-    std::cout << "Oczekiwane gole: ES " << expectedGoals(teams[spain], teams[poland])
-              << ", PL " << expectedGoals(teams[poland], teams[spain]) << "\n\n";
-
+    std::cout << "Mecze pucharowe PL - WA\n";
     for (int i = 0; i < 10; i++) {
-        MatchResult match = simulateMatch(teams, spain, poland, rng);
+        MatchResult match = simulateKnockoutMatch(teams, poland, wales, rng);
         printMatch(teams, match);
     }
 
+    int matches = 100000;
+    int extraTimes = 0;
+    int penaltyShootouts = 0;
+    int polandWins = 0;
+    int polandPenaltyWins = 0;
+
+    for (int i = 0; i < matches; i++) {
+        MatchResult match = simulateKnockoutMatch(teams, poland, wales, rng);
+        if (match.extraTime) {
+            extraTimes++;
+        }
+        if (match.penalties) {
+            penaltyShootouts++;
+            if (match.winner == poland) {
+                polandPenaltyWins++;
+            }
+        }
+        if (match.winner == poland) {
+            polandWins++;
+        }
+    }
     return 0;
 }
