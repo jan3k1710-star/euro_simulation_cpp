@@ -3,8 +3,8 @@
 #include <cmath>
 
 const int QUARTERS = 6;
-const double BASE_GOALS = 1.3;
-const double ELO_FACTOR = 1.0;
+const double BASE_GOALS = 1.4;
+const double ELO_FACTOR = 0.9;
 
 double expectedGoals(const Team& team, const Team& opponent) {
     double eloDiff = team.elo - opponent.elo;

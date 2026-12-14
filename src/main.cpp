@@ -4,6 +4,7 @@
 #include <stdexcept>
 #include <string>
 
+#include "calibration.h"
 #include "match.h"
 #include "team.h"
 
@@ -34,6 +35,9 @@ int main(int argc, char* argv[]) {
 
     std::map<std::string, int> teamIndex = buildTeamIndex(teams);
     std::mt19937_64 rng(2026);
+
+    runCalibration(100000, rng);
+    std::cout << '\n';
 
     int spain = teamIndex.at("ES");
     int poland = teamIndex.at("PL");
