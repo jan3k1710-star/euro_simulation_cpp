@@ -1,31 +1,45 @@
-#include <fstream>
+#include <iomanip>
 #include <iostream>
+#include <random>
+#include <stdexcept>
 #include <string>
 
-int main(int argc, char* argv[]) {
-    // Ścieżkę do pliku z drużynami można podać jako argument;
-    // domyślnie bierzemy data/europe_master_teams.csv z repozytorium.
-    const std::string teamsPath =
-        (argc > 1) ? argv[1] : std::string(EURO_DATA_DIR) + "/europe_master_teams.csv";
+#include "match.h"
+#include "team.h"
 
-    std::ifstream file(teamsPath);
-    if (!file) {
-        std::cerr << "Nie mogę otworzyć pliku: " << teamsPath << '\n';
+void printMatch(const std::vector<Team>& teams, const MatchResult& match) {
+    std::cout << teams[match.home].code << " "
+              << match.homeGoals << ":" << match.awayGoals << " "
+              << teams[match.away].code << '\n';
+}
+
+int main(int argc, char* argv[]) {
+    std::string teamsPath = std::string(EURO_DATA_DIR) + "/europe_master_teams.csv";
+    teamsPath = argv[1];
+
+
+    std::vector<Team> teams;
+    try {
+        teams = loadTeams(teamsPath);
+    } catch (const std::exception& e) {
+        std::cerr << e.what() << '\n';
         return 1;
     }
 
-    std::string header;
-    std::getline(file, header);
+    std::map<std::string, int> teamIndex = buildTeamIndex(teams);
+    std::mt19937_64 rng(2026);
 
-    int rows = 0;
-    for (std::string line; std::getline(file, line);) {
-        if (!line.empty()) {
-            ++rows;
-        }
+    int spain = teamIndex.at("ES");
+    int poland = teamIndex.at("PL");
+
+    std::cout << std::fixed << std::setprecision(2);
+    std::cout << "Oczekiwane gole: ES " << expectedGoals(teams[spain], teams[poland])
+              << ", PL " << expectedGoals(teams[poland], teams[spain]) << "\n\n";
+
+    for (int i = 0; i < 10; i++) {
+        MatchResult match = simulateMatch(teams, spain, poland, rng);
+        printMatch(teams, match);
     }
 
-    std::cout << "Euro simulation — środowisko działa.\n"
-              << "Plik: " << teamsPath << '\n'
-              << "Wczytano " << rows << " drużyn.\n";
     return 0;
 }

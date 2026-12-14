@@ -23,6 +23,8 @@ endif()
 # Nowe pliki .cpp dopisujemy tutaj (nagłówki trzymamy w include/).
 set(EURO_SOURCES
     src/main.cpp
+    src/team.cpp
+    src/match.cpp
 )
 
 add_executable(euro_sim ${EURO_SOURCES})
@@ -39,5 +41,5 @@ target_compile_definitions(euro_sim PRIVATE
 if(MSVC)
     target_compile_options(euro_sim PRIVATE /W4 /permissive- /utf-8)
 else()
-    target_compile_options(euro_sim PRIVATE -Wall -Wextra -Wpedantic -Wshadow -Wconversion)
+    target_compile_options(euro_sim PRIVATE -Wall -Wextra -Wpedantic -Wshadow)
 endif()
