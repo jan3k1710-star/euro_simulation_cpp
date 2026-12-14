@@ -15,14 +15,20 @@ void printMatch(const std::vector<Team>& teams, const MatchResult& match) {
 
 int main(int argc, char* argv[]) {
     std::string teamsPath = std::string(EURO_DATA_DIR) + "/europe_master_teams.csv";
-    teamsPath = argv[1];
-
+    if (argc > 1) {
+        teamsPath = argv[1];
+    }
 
     std::vector<Team> teams;
     try {
         teams = loadTeams(teamsPath);
     } catch (const std::exception& e) {
         std::cerr << e.what() << '\n';
+        return 1;
+    }
+
+    if (teams.empty()) {
+        std::cerr << "Brak drużyn w pliku: " << teamsPath << '\n';
         return 1;
     }
 
