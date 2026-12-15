@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <fstream>
+#include <iomanip>
 #include <iostream>
 
 static bool compareRankingRows(const TeamRankingRow &a,
@@ -62,18 +63,22 @@ void printMatch(const std::vector<Team> &teams, const MatchResult &match) {
 void printSummaryTable(const std::array<TeamRankingRow, 24> &ranking,
                        const std::vector<Team> &teams, int simulations,
                        double elapsedMs) {
-  // TODO: uzyc <iomanip> (std::setw, std::fixed, std::setprecision),
-  // aby ladnie wyrownac kolumny tabeli oraz ujednolicic liczbe miejsc po
-  // przecinku.
   double sumR16 = 0.0;
   double sumQF = 0.0;
   double sumSF = 0.0;
   double sumFinal = 0.0;
   double sumChamp = 0.0;
 
+  // fixed + setprecision(2): zawsze 2 miejsca po przecinku
+  std::cout << std::fixed << std::setprecision(2);
+
   std::cout << "\nWyniki (" << simulations << " symulacji, czas: " << elapsedMs
             << " ms)\n";
-  std::cout << "druzyna 1/8 1/4 1/2 final mistrz\n";
+
+  // setw(n): nastepna wartosc zajmuje n znakow (dopelniona spacjami z lewej)
+  std::cout << std::setw(7) << "druzyna" << std::setw(10) << "1/8"
+            << std::setw(10) << "1/4" << std::setw(10) << "1/2"
+            << std::setw(10) << "final" << std::setw(10) << "mistrz" << "\n";
   for (size_t k = 0; k < 24; k++) {
     const TeamRankingRow &row = ranking[k];
     size_t t = static_cast<size_t>(row.team);
@@ -89,12 +94,16 @@ void printSummaryTable(const std::array<TeamRankingRow, 24> &ranking,
     sumFinal += pFinal;
     sumChamp += pChamp;
 
-    std::cout << teams[t].code << " " << pR16 << "% " << pQF << "% " << pSF
-              << "% " << pFinal << "% " << pChamp << "%\n";
+    std::cout << std::setw(7) << teams[t].code << std::setw(9) << pR16 << "%"
+              << std::setw(9) << pQF << "%" << std::setw(9) << pSF << "%"
+              << std::setw(9) << pFinal << "%" << std::setw(9) << pChamp
+              << "%\n";
   }
 
-  std::cout << "SUMA " << sumR16 << "% " << sumQF << "% " << sumSF << "% "
-            << sumFinal << "% " << sumChamp << "%\n";
+  std::cout << std::setw(7) << "SUMA" << std::setw(9) << sumR16 << "%"
+            << std::setw(9) << sumQF << "%" << std::setw(9) << sumSF << "%"
+            << std::setw(9) << sumFinal << "%" << std::setw(9) << sumChamp
+            << "%\n";
 }
 
 void printSampleTournament(const SampleTournament &sample,
@@ -102,18 +111,32 @@ void printSampleTournament(const SampleTournament &sample,
   std::cout << "\n=== Przykladowy przebieg jednego turnieju ("
             << sample.groups.size() << " grup) ===\n";
 
-  // TODO: wypisac pelny przebieg turnieju:
-  // 1. Wszystkie 6 grup przez: printGroup(sample.groups[g], teams);
-  // 2. Mecze 1/8 finalu (sample.knockout.roundOf16Matches) przez
-  // printMatch(teams, ...);
-  // 3. Mecze 1/4 finalu (sample.knockout.quarterFinalMatches) przez
-  // printMatch(teams, ...);
-  // 4. Mecze 1/2 finalu (sample.knockout.semiFinalMatches) przez
-  // printMatch(teams, ...);
-  // 5. Mecz finalowy (jak ponizej) oraz ogloszenie mistrza
-  // (sample.knockout.champion).
-  std::cout << "Final przykladowego turnieju: ";
+  for (size_t g = 0; g < sample.groups.size(); g++) {
+    printGroup(sample.groups[g], teams);
+    std::cout << "\n";
+  }
+
+  std::cout << "1/8 finalu\n";
+  for (size_t m = 0; m < sample.knockout.roundOf16Matches.size(); m++) {
+    printMatch(teams, sample.knockout.roundOf16Matches[m]);
+  }
+
+  std::cout << "\n1/4 finalu\n";
+  for (size_t m = 0; m < sample.knockout.quarterFinalMatches.size(); m++) {
+    printMatch(teams, sample.knockout.quarterFinalMatches[m]);
+  }
+
+  std::cout << "\n1/2 finalu\n";
+  for (size_t m = 0; m < sample.knockout.semiFinalMatches.size(); m++) {
+    printMatch(teams, sample.knockout.semiFinalMatches[m]);
+  }
+
+  std::cout << "\nFinal\n";
   printMatch(teams, sample.knockout.finalMatch);
+
+  std::cout << "\nMistrz: "
+            << teams[static_cast<size_t>(sample.knockout.champion)].code
+            << "\n";
 }
 
 void exportSummaryCsv(const std::string &outputPath,
@@ -128,11 +151,17 @@ void exportSummaryCsv(const std::string &outputPath,
 
   out << "team;r16_pct;qf_pct;sf_pct;final_pct;champion_pct\n";
 
-  // TODO: dopisac petle po 24 wierszach 'ranking', wyliczajaca procenty
-  // (100.0 * licznik / simulations) i zapisujaca wiersze CSV z separatorem ';'
-  // pod wykresy do sprawozdania.
-  std::cout << "TODO (Karol): zapisano naglowek CSV w '" << outputPath
-            << "' (do dopisania " << ranking.size() << " wierszy z puli "
-            << teams.size() << " druzyn dla " << simulations
-            << " symulacji).\n";
+  for (size_t k = 0; k < ranking.size(); k++) {
+    const TeamRankingRow &row = ranking[k];
+    size_t t = static_cast<size_t>(row.team);
+
+    out << teams[t].code << ";"
+        << 100.0 * row.roundOf16 / simulations << ";"
+        << 100.0 * row.quarter / simulations << ";"
+        << 100.0 * row.semi / simulations << ";"
+        << 100.0 * row.finalCount / simulations << ";"
+        << 100.0 * row.champion / simulations << "\n";
+  }
+
+  std::cout << "Zapisano wyniki do pliku: " << outputPath << "\n";
 }

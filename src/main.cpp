@@ -107,9 +107,9 @@ int main(int argc, char* argv[]) {
     bool runCalib = false;
     bool fixedGroups = false;
     bool useVolatility = true;
-    bool showSample = false;
-    std::string hostCode = "";   // np. "PL" albo "DE" (+60 Elo i pewne miejsce w turnieju)
-    std::string exportPath = ""; // np. "wyniki.csv"
+    bool showSample = true;
+    std::string hostCode = "PL";   // np. "PL" albo "DE" (+60 Elo i pewne miejsce w turnieju)
+    std::string exportPath = "wyniki.csv"; // np. "wyniki.csv"
 
     std::vector<Team> teams;
     try {

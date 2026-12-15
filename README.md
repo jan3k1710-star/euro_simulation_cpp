@@ -39,6 +39,44 @@ Domyślnie program czyta `data/europe_master_teams.csv`. Inny plik można podać
 ./build/euro_sim sciezka/do/pliku.csv
 ```
 
+## Ustawienia symulacji
+
+Program nie ma flag wiersza poleceń (poza ścieżką do CSV). Ustawienia zmienia się na początku funkcji `main` w `src/main.cpp`, a potem trzeba przebudować projekt (`cmake --build build`).
+
+| Zmienna | Domyślnie | Znaczenie |
+|---|---|---|
+| `simulations` | `100000` | liczba symulowanych turniejów |
+| `showSample` | `true` | wypisuje pełny przebieg jednego turnieju (grupy z tabelami, 1/8, 1/4, 1/2, finał) |
+| `hostCode` | `"PL"` | gospodarz turnieju: +60 Elo i pewne miejsce w stawce (`""` = brak gospodarza) |
+| `exportPath` | `"wyniki.csv"` | plik CSV z wynikami (`""` = bez zapisu) |
+| `fixedGroups` | `false` | `true` = jedno losowanie grup dla wszystkich symulacji, `false` = nowe losowanie w każdej |
+| `useVolatility` | `true` | losowa forma drużyny w każdym turnieju (na podstawie `form_volatility`) |
+| `runCalib` | `false` | przed symulacją wypisuje kalibrację modelu meczu względem wzoru Elo |
+
+## Wyniki
+
+Turniej: 24 drużyny (najlepsze według Elo, Polska zawsze w stawce), 4 koszyki po 6 drużyn, 6 grup. Z każdej grupy awansują 2 pierwsze drużyny oraz 4 najlepsze z trzecich miejsc. Faza pucharowa ma dogrywkę i rzuty karne, a drabinka odpowiada Euro 2024.
+
+Program wypisuje w konsoli tabelę z procentem symulacji, w których drużyna:
+
+| Kolumna | Znaczenie |
+|---|---|
+| `1/8` | wyszła z grupy |
+| `1/4`, `1/2` | doszła do ćwierćfinału / półfinału |
+| `final` | doszła do finału |
+| `mistrz` | zdobyła mistrzostwo |
+
+Ostatni wiersz `SUMA` służy do kontroli (16, 8, 4, 2 i 1 drużyna na rundę, czyli 1600%, 800%, 400%, 200% i 100%).
+
+Ten sam ranking trafia do pliku `exportPath` (CSV, separator `;`, kropka dziesiętna):
+
+```
+team;r16_pct;qf_pct;sf_pct;final_pct;champion_pct
+ES;99.917;93.052;78.928;63.932;48.896
+```
+
+## Debugowanie
+
 Domyślny typ builda to Release. Do debugowania:
 
 ```bash
