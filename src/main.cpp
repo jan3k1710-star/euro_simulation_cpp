@@ -1,35 +1,99 @@
+#include <algorithm>
+#include <array>
+#include <chrono>
 #include <iostream>
 #include <random>
 #include <stdexcept>
 #include <string>
+#include <vector>
 
 #include "calibration.h"
 #include "group.h"
+#include "knockout.h"
 #include "match.h"
+#include "modifiers.h"
+#include "report.h"
 #include "team.h"
-#include <algorithm>
 
-bool betterThird(const GroupStanding& a, const GroupStanding& b) {
-    if (a.points != b.points) {
-        return a.points > b.points;
+struct TeamSeed {
+    int team = -1;
+    double elo = 0.0;
+};
+
+static bool compareTeamSeeds(const TeamSeed& a, const TeamSeed& b) {
+    if (a.elo != b.elo) {
+        return a.elo > b.elo;
     }
-    if (a.goalDifference() != b.goalDifference()) {
-        return a.goalDifference() > b.goalDifference();
-    }
-    return a.goalsFor > b.goalsFor;
+    return a.team < b.team;
 }
 
-void printMatch(const std::vector<Team>& teams, const MatchResult& match) {
-    std::cout << teams[match.home].code << " "
-              << match.homeGoals << ":" << match.awayGoals << " "
-              << teams[match.away].code;
-
-    if (match.penalties) {
-        std::cout << " (po dogrywce, karne wygrywa " << teams[match.winner].code << ")";
-    } else if (match.extraTime) {
-        std::cout << " (po dogrywce)";
+static bool containsTeam(const std::array<int, 24>& roster, int teamId) {
+    for (int id : roster) {
+        if (id == teamId) {
+            return true;
+        }
     }
-    std::cout << '\n';
+    return false;
+}
+
+static std::array<int, 24> selectTournamentRoster(const std::vector<Team>& teams,
+                                                  const std::map<std::string, int>& teamIndex,
+                                                  const std::string& hostCode) {
+    std::vector<TeamSeed> allSeeds(teams.size());
+    for (size_t i = 0; i < teams.size(); i++) {
+        allSeeds[i].team = static_cast<int>(i);
+        allSeeds[i].elo = teams[i].elo;
+    }
+    std::sort(allSeeds.begin(), allSeeds.end(), compareTeamSeeds);
+
+    std::array<int, 24> roster = {};
+    for (size_t i = 0; i < 24; i++) {
+        roster[i] = allSeeds[i].team;
+    }
+
+    size_t replaceSlot = 23;
+
+    if (!hostCode.empty()) {
+        int hostId = teamIndex.at(hostCode);
+        if (!containsTeam(roster, hostId)) {
+            roster[replaceSlot] = hostId;
+            replaceSlot--;
+        }
+    }
+
+    auto plIt = teamIndex.find("PL");
+    if (plIt != teamIndex.end() && !containsTeam(roster, plIt->second)) {
+        roster[replaceSlot] = plIt->second;
+    }
+
+    std::array<TeamSeed, 24> rosterSeeds = {};
+    for (size_t i = 0; i < 24; i++) {
+        int id = roster[i];
+        rosterSeeds[i].team = id;
+        rosterSeeds[i].elo = teams[static_cast<size_t>(id)].elo;
+    }
+    std::sort(rosterSeeds.begin(), rosterSeeds.end(), compareTeamSeeds);
+
+    for (size_t i = 0; i < 24; i++) {
+        roster[i] = rosterSeeds[i].team;
+    }
+    return roster;
+}
+
+static void drawGroupsFromPots(std::array<int, 6>& pot1,
+                               std::array<int, 6>& pot2,
+                               std::array<int, 6>& pot3,
+                               std::array<int, 6>& pot4,
+                               std::array<std::array<int, 4>, 6>& groups,
+                               std::mt19937_64& rng) {
+    std::shuffle(pot1.begin(), pot1.end(), rng);
+    std::shuffle(pot2.begin(), pot2.end(), rng);
+    std::shuffle(pot3.begin(), pot3.end(), rng);
+    std::shuffle(pot4.begin(), pot4.end(), rng);
+
+    for (size_t g = 0; g < 6; g++) {
+        groups[g] = {{pot1[g], pot2[g], pot3[g], pot4[g]}};
+    }
 }
 
 int main(int argc, char* argv[]) {
@@ -37,6 +101,15 @@ int main(int argc, char* argv[]) {
     if (argc > 1) {
         teamsPath = argv[1];
     }
+
+    // Ustawienia symulacji
+    int simulations = 100000;
+    bool runCalib = false;
+    bool fixedGroups = false;
+    bool useVolatility = true;
+    bool showSample = false;
+    std::string hostCode = "";   // np. "PL" albo "DE" (+60 Elo i pewne miejsce w turnieju)
+    std::string exportPath = ""; // np. "wyniki.csv"
 
     std::vector<Team> teams;
     try {
@@ -46,145 +119,133 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    if (teams.empty()) {
-        std::cerr << "Brak drużyn w pliku: " << teamsPath << '\n';
+    if (teams.size() < 24) {
+        std::cerr << "Za mało drużyn do rozegrania turnieju (wymagane min. 24, wczytano "
+                  << teams.size() << ") z pliku: " << teamsPath << '\n';
         return 1;
     }
 
+    if (runCalib) {
+        std::mt19937_64 calibRng(2026);
+        runCalibration(100000, calibRng);
+        std::cout << '\n';
+    }
+
     std::map<std::string, int> teamIndex = buildTeamIndex(teams);
+    if (!hostCode.empty() && teamIndex.find(hostCode) == teamIndex.end()) {
+        std::cerr << "Nieznany kod gospodarza: " << hostCode << '\n';
+        return 1;
+    }
+
+    std::vector<TeamModifier> modifiers = buildDefaultModifiers(hostCode);
+    applyStaticModifiers(teams, modifiers);
+
+    if (!hostCode.empty()) {
+        std::cout << "Gospodarz turnieju: " << hostCode
+                  << " (+" << HOST_ELO_BONUS << " Elo)\n";
+    }
+
+    std::array<int, 24> activeTeams = selectTournamentRoster(teams, teamIndex, hostCode);
+
+    std::array<int, 6> pot1 = {};
+    std::array<int, 6> pot2 = {};
+    std::array<int, 6> pot3 = {};
+    std::array<int, 6> pot4 = {};
+    for (size_t i = 0; i < 6; i++) {
+        pot1[i] = activeTeams[i];
+        pot2[i] = activeTeams[i + 6];
+        pot3[i] = activeTeams[i + 12];
+        pot4[i] = activeTeams[i + 18];
+    }
+
     std::mt19937_64 rng(2026);
+    const std::array<char, 6> groupNames = {{'A', 'B', 'C', 'D', 'E', 'F'}};
+    std::array<std::array<int, 4>, 6> groups = {};
 
-    runCalibration(100000, rng);
-    std::cout << '\n';
-
-    std::vector<int> pot1;
-    std::vector<int> pot2;
-    std::vector<int> pot3;
-    std::vector<int> pot4;
-    for (int i = 0; i < 6; i++) {
-        pot1.push_back(i);
-        pot2.push_back(i + 6);
-        pot3.push_back(i + 12);
-        pot4.push_back(i + 18);
-    }
-
-    pot4[5] = teamIndex.at("PL");   // Zobaczyc Polskę, czemu nie :) 
-
-    std::shuffle(pot1.begin(), pot1.end(), rng);
-    std::shuffle(pot2.begin(), pot2.end(), rng);
-    std::shuffle(pot3.begin(), pot3.end(), rng);
-    std::shuffle(pot4.begin(), pot4.end(), rng);
-
-    std::vector<std::string> groupNames = {"A", "B", "C", "D", "E", "F"};
-    std::vector<std::vector<int>> groups;
-    for (int g = 0; g < 6; g++) {
-        std::vector<int> group;
-        group.push_back(pot1[g]);
-        group.push_back(pot2[g]);
-        group.push_back(pot3[g]);
-        group.push_back(pot4[g]);
-        groups.push_back(group);
-    }
-
-    std::cout << "Losowanie\n";
-    for (int g = 0; g < 6; g++) {
-        std::cout << "Grupa " << groupNames[g] << ":";
-        for (int j = 0; j < 4; j++) {
-            std::cout << " " << teams[groups[g][j]].code;
-        }
-        std::cout << "\n";
-    }
-
-    int simulations = 100000;
-    int advanced[52];
-    int finals[52];
-    int champions[52];
-    for (int i = 0; i < 52; i++) {
-        advanced[i] = 0;
-        finals[i] = 0;
-        champions[i] = 0;
-    }
-
-    // Cały bracket
-    for (int i = 0; i < simulations; i++) {
-        std::vector<int> bracket;
-        std::vector <GroupStanding> thirdTeams;
-        for (int g = 0; g < 6; g++) {
-            Group group = simulateGroup(groupNames[g], groups[g], teams, rng);
-            bracket.push_back(group.table[0].team);
-            bracket.push_back(group.table[1].team);
-            thirdTeams.push_back(group.table[2]);
-        }
-
-        std::shuffle(thirdTeams.begin(), thirdTeams.end(), rng);
-        std::stable_sort(thirdTeams.begin(), thirdTeams.end(), betterThird);
-
-        for (int k = 0; k < 4; k++) {
-            bracket.push_back(thirdTeams[k].team);
-        }
-
-        int order[16] = {0, 5, 7, 9, 2, 12, 10, 13, 6, 11, 1, 3, 8, 14, 4, 15};
-
-        std::vector<int> round;
-        for (int k = 0; k < 16; k++) {
-            round.push_back(bracket[order[k]]);
-        }
-
-        std::vector<int> quarter;
-        for (int k = 0; k < 16; k += 2) {
-            MatchResult match = simulateKnockoutMatch(teams, round[k], round[k + 1], rng);
-            quarter.push_back(match.winner);
-        }
-
-        std::vector<int> semi;
-        for (int k = 0; k < 8; k += 2) {
-            MatchResult match = simulateKnockoutMatch(teams, quarter[k], quarter[k + 1], rng);
-            semi.push_back(match.winner);
-        }
-
-        std::vector<int> finalTeams;
-        for (int k = 0; k < 4; k += 2) {
-            MatchResult match = simulateKnockoutMatch(teams, semi[k], semi[k + 1], rng);
-            finalTeams.push_back(match.winner);
-        }
-
-        MatchResult finalMatch = simulateKnockoutMatch(teams, finalTeams[0], finalTeams[1], rng);
-        int champion = finalMatch.winner;
-        
-        for (int k = 0; k < 16; k++) {
-            advanced[round[k]]++;
-        }
-        for (int k = 0; k < 2; k++) {
-            finals[finalTeams[k]]++;
-        }
-        champions[champion]++;
-    }
-
-    std::vector<int> ranking;
-    for (int g = 0; g < 6; g++) {
-        for (int j = 0; j < 4; j++) {
-            ranking.push_back(groups[g][j]);
-        }
-    }
-
-    for (int a = 0; a < 24; a++) {
-        for (int b = 0; b < 23; b++) {
-            if (champions[ranking[b]] < champions[ranking[b + 1]]) {
-                int tmp = ranking[b];
-                ranking[b] = ranking[b + 1];
-                ranking[b + 1] = tmp;
+    if (fixedGroups) {
+        drawGroupsFromPots(pot1, pot2, pot3, pot4, groups, rng);
+        std::cout << "Losowanie (stale grupy)\n";
+        for (size_t g = 0; g < 6; g++) {
+            std::cout << "Grupa " << groupNames[g] << ":";
+            for (size_t j = 0; j < 4; j++) {
+                std::cout << " " << teams[static_cast<size_t>(groups[g][j])].code;
             }
+            std::cout << "\n";
+        }
+    } else {
+        std::cout << "Koszyki (losowanie grup w kazdej symulacji)\n";
+        const std::array<const std::array<int, 6>*, 4> potsView = {{&pot1, &pot2, &pot3, &pot4}};
+        for (size_t p = 0; p < 4; p++) {
+            std::cout << "Koszyk " << (p + 1) << ":";
+            for (size_t j = 0; j < 6; j++) {
+                int id = (*potsView[p])[j];
+                std::cout << " " << teams[static_cast<size_t>(id)].code;
+            }
+            std::cout << "\n";
         }
     }
 
-    std::cout << "\nWyniki (" << simulations << " symulacji)\n";
-    std::cout << "druzyna wyjscie_z_grupy final mistrz\n";
-    for (int k = 0; k < 24; k++) {
-        int t = ranking[k];
-        std::cout << teams[t].code << " "
-                  << 100.0 * advanced[t] / simulations << "% "
-                  << 100.0 * finals[t] / simulations << "% "
-                  << 100.0 * champions[t] / simulations << "%\n";
+    std::vector<int> roundOf16Count(teams.size(), 0);
+    std::vector<int> quarterCount(teams.size(), 0);
+    std::vector<int> semiCount(teams.size(), 0);
+    std::vector<int> finalCount(teams.size(), 0);
+    std::vector<int> championCount(teams.size(), 0);
+
+    std::vector<Team> workingTeams = teams;
+    SampleTournament sample;
+
+    auto startTime = std::chrono::steady_clock::now();
+
+    for (int sim = 0; sim < simulations; sim++) {
+        if (!fixedGroups) {
+            drawGroupsFromPots(pot1, pot2, pot3, pot4, groups, rng);
+        }
+
+        if (useVolatility) {
+            applyTournamentVolatility(teams, activeTeams, workingTeams, rng);
+        }
+
+        std::array<Group, 6> simulatedGroups;
+        for (size_t g = 0; g < 6; g++) {
+            simulatedGroups[g] = simulateGroup(static_cast<int>(g), groupNames[g], groups[g], workingTeams, rng);
+        }
+
+        KnockoutResult ko = simulateKnockout(simulatedGroups, workingTeams, rng);
+
+        if (sim == 0 && showSample) {
+            sample.groups = simulatedGroups;
+            sample.knockout = ko;
+        }
+
+        for (int teamId : ko.roundOf16Teams) {
+            roundOf16Count[static_cast<size_t>(teamId)]++;
+        }
+        for (int teamId : ko.quarterFinalTeams) {
+            quarterCount[static_cast<size_t>(teamId)]++;
+        }
+        for (int teamId : ko.semiFinalTeams) {
+            semiCount[static_cast<size_t>(teamId)]++;
+        }
+        for (int teamId : ko.finalTeams) {
+            finalCount[static_cast<size_t>(teamId)]++;
+        }
+        championCount[static_cast<size_t>(ko.champion)]++;
+    }
+
+    auto endTime = std::chrono::steady_clock::now();
+    double elapsedMs = std::chrono::duration<double, std::milli>(endTime - startTime).count();
+
+    std::array<TeamRankingRow, 24> ranking = buildSummaryRanking(
+        activeTeams, roundOf16Count, quarterCount, semiCount, finalCount, championCount);
+
+    printSummaryTable(ranking, teams, simulations, elapsedMs);
+
+    if (showSample) {
+        printSampleTournament(sample, teams);
+    }
+
+    if (!exportPath.empty()) {
+        exportSummaryCsv(exportPath, ranking, teams, simulations);
     }
 
     return 0;

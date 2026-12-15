@@ -1,7 +1,7 @@
 #pragma once
 
+#include <array>
 #include <random>
-#include <string>
 #include <vector>
 
 #include "match.h"
@@ -9,6 +9,7 @@
 
 struct GroupStanding {
     int team = -1;
+    int groupIndex = -1;
     int played = 0;
     int wins = 0;
     int draws = 0;
@@ -21,12 +22,13 @@ struct GroupStanding {
 };
 
 struct Group {
-    std::string name;
-    std::vector<int> teams;
-    std::vector<MatchResult> matches;
-    std::vector<GroupStanding> table;
+    int index = -1;
+    char name = 'A';
+    std::array<int, 4> teams = {};
+    std::array<MatchResult, 6> matches = {};
+    std::array<GroupStanding, 4> table = {};
 };
 
-Group simulateGroup(const std::string& name, const std::vector<int>& groupTeams,
+Group simulateGroup(int groupIndex, char name, const std::array<int, 4>& groupTeams,
                     const std::vector<Team>& teams, std::mt19937_64& rng);
 void printGroup(const Group& group, const std::vector<Team>& teams);

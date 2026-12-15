@@ -7,8 +7,8 @@
 struct Team {
     std::string code;
     double elo = 0.0;
-    double avgGF = 0.0;
-    double avgGA = 0.0;
+    double avgGF = 1.4;
+    double avgGA = 1.4;
     double volatility = 0.0;
     double penaltyWR = 0.5;
 };

@@ -15,7 +15,9 @@ struct MatchResult {
     int winner = -1;
 };
 
+double teamStyleTempo(const Team& team);
 double expectedGoals(const Team& team, const Team& opponent);
 double penaltyWinChance(const Team& team, const Team& opponent);
+
 MatchResult simulateMatch(const std::vector<Team>& teams, int home, int away, std::mt19937_64& rng);
 MatchResult simulateKnockoutMatch(const std::vector<Team>& teams, int home, int away, std::mt19937_64& rng);
