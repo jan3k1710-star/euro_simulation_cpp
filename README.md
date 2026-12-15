@@ -75,6 +75,8 @@ team;r16_pct;qf_pct;sf_pct;final_pct;champion_pct
 ES;99.917;93.052;78.928;63.932;48.896
 ```
 
+Plik zapisuje się w katalogu, z którego uruchamiamy program. Plik `wyniki.csv` w repozytorium to **przykładowy wynik** pełnej symulacji z domyślnymi ustawieniami (100 000 turniejów, ziarno 2026). Uruchomienie programu z głównego katalogu repozytorium nadpisze go.
+
 ## Debugowanie
 
 Domyślny typ builda to Release. Do debugowania:
@@ -93,6 +95,7 @@ src/             kod źródłowy (.cpp)
 data/            dane wejściowe (CSV, separator ';')
 scripts/         skrypt Python, który przygotował dane
 agent.md         opis danych i decyzji projektowych
+wyniki.csv       przykładowy wynik symulacji
 ```
 
 ## Dodawanie nowych plików
@@ -107,6 +110,18 @@ set(EURO_SOURCES
 ```
 
 Nagłówki wrzucamy do `include/` i dołączamy bez ścieżki: `#include "team.h"`.
+
+## Konwencja nazw
+
+| Element | Styl | Przykłady |
+|---|---|---|
+| Typy (`struct`) | PascalCase | `Team`, `MatchResult`, `GroupStanding` |
+| Funkcje | camelCase | `loadTeams`, `simulateMatch`, `simulateKnockout` |
+| Zmienne i pola struktur | camelCase | `teamIndex`, `homeGoals`, `penaltyWR` |
+| Stałe | UPPER_SNAKE_CASE | `BASE_GOALS`, `ELO_FACTOR`, `HOST_ELO_BONUS` |
+| Pliki | małe litery | `match.cpp`, `knockout.h` |
+
+Nazwy mają być opisowe, a długie nazwy są w porządku (np. `selectBestThirdPlaced`). Nazwy w snake_case w kodzie (`push_back`, `is_open`) pochodzą wyłącznie z biblioteki standardowej.
 
 ## Dane
 
