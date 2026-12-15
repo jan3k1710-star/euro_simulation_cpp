@@ -16,6 +16,9 @@ static std::vector<std::string> splitLine(const std::string& line, char separato
 
 std::vector<Team> loadTeams(const std::string& path) {
     std::ifstream file(path);
+    if (!file.is_open()) {
+        throw std::runtime_error("Nie można otworzyć pliku: " + path);
+    }
     std::vector<Team> teams;
     std::string line;
     std::getline(file, line);

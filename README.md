@@ -33,11 +33,24 @@ cmake --build build --config Release
 build\Release\euro_sim.exe
 ```
 
-Domyślnie program czyta `data/europe_master_teams.csv`. Inny plik można podać jako argument:
+Domyślnie program czyta `data/europe_master_teams.csv`. Inny plik oraz opcje symulacji można podać jako argumenty:
 
 ```bash
 ./build/euro_sim sciezka/do/pliku.csv
+./build/euro_sim --host PL --sample --export wyniki.csv
 ```
+
+### Opcje wiersza poleceń (CLI)
+
+| Opcja | Działanie |
+|---|---|
+| `<sciezka.csv>` | Własny plik wejściowy z drużynami (domyślnie `data/europe_master_teams.csv`) |
+| `--calibrate` | Uruchamia tabelę kalibracji modelu meczu względem teoretycznej krzywej Elo |
+| `--fixed-groups` | Losuje grupy tylko raz przed pętlą (domyślnie grupy są losowane w każdej ze 100 000 symulacji) |
+| `--host <KOD>` | Nadaje wybranej reprezentacji status gospodarza (`+60 Elo` i pewne miejsce w turnieju, np. `--host PL`) |
+| `--no-volatility` | Wyłącza losowość formy turniejowej `form_volatility` |
+| `--sample` | Wypisuje przykładowy przebieg jednego pełnego turnieju (`report.cpp`) |
+| `--export <plik.csv>` | Eksportuje tabelę prawdopodobieństw do pliku CSV (`report.cpp`) |
 
 Domyślny typ builda to Release. Do debugowania:
 

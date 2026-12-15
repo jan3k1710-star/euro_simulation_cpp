@@ -18,13 +18,20 @@ void runCalibration(int matchesPerRow, std::mt19937_64& rng) {
     std::cout << "roznica golA golB wygr remis przegr wynikSym wynikElo\n";
 
     for (int diff : eloDiffs) {
+        // Neutralne wartości stylu (1.4 + 1.4 = 2.8 -> tempo 1.0) do czystej weryfikacji krzywej Elo
         Team strong;
         strong.code = "A";
         strong.elo = 1800 + diff;
+        strong.avgGF = 1.4;
+        strong.avgGA = 1.4;
+        strong.volatility = 0.0;
 
         Team weak;
         weak.code = "B";
         weak.elo = 1800;
+        weak.avgGF = 1.4;
+        weak.avgGA = 1.4;
+        weak.volatility = 0.0;
 
         std::vector<Team> teams = {strong, weak};
 

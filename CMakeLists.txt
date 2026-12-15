@@ -27,6 +27,9 @@ set(EURO_SOURCES
     src/match.cpp
     src/calibration.cpp
     src/group.cpp
+    src/knockout.cpp
+    src/modifiers.cpp
+    src/report.cpp
 )
 
 add_executable(euro_sim ${EURO_SOURCES})
