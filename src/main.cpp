@@ -98,41 +98,18 @@ static void drawGroupsFromPots(std::array<int, 6>& pot1,
 
 int main(int argc, char* argv[]) {
     std::string teamsPath = std::string(EURO_DATA_DIR) + "/europe_master_teams.csv";
-    bool calibrate = false;
+    if (argc > 1) {
+        teamsPath = argv[1];
+    }
+
+    // Ustawienia symulacji
+    int simulations = 100000;
+    bool runCalib = false;
     bool fixedGroups = false;
     bool useVolatility = true;
     bool showSample = false;
-    std::string hostCode;
-    std::string exportPath;
-
-    for (int i = 1; i < argc; i++) {
-        std::string arg = argv[i];
-        if (arg == "--calibrate") {
-            calibrate = true;
-        } else if (arg == "--fixed-groups") {
-            fixedGroups = true;
-        } else if (arg == "--no-volatility") {
-            useVolatility = false;
-        } else if (arg == "--sample") {
-            showSample = true;
-        } else if (arg == "--host") {
-            if (i + 1 >= argc) {
-                std::cerr << "Brak kodu reprezentacji po fladze --host\n";
-                return 1;
-            }
-            i++;
-            hostCode = argv[i];
-        } else if (arg == "--export") {
-            if (i + 1 >= argc) {
-                std::cerr << "Brak ścieżki pliku po fladze --export\n";
-                return 1;
-            }
-            i++;
-            exportPath = argv[i];
-        } else {
-            teamsPath = arg;
-        }
-    }
+    std::string hostCode = "";   // np. "PL" albo "DE" (+60 Elo i pewne miejsce w turnieju)
+    std::string exportPath = ""; // np. "wyniki.csv"
 
     std::vector<Team> teams;
     try {
@@ -148,7 +125,7 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    if (calibrate) {
+    if (runCalib) {
         std::mt19937_64 calibRng(2026);
         runCalibration(100000, calibRng);
         std::cout << '\n';
@@ -208,7 +185,6 @@ int main(int argc, char* argv[]) {
         }
     }
 
-    int simulations = 100000;
     std::vector<int> roundOf16Count(teams.size(), 0);
     std::vector<int> quarterCount(teams.size(), 0);
     std::vector<int> semiCount(teams.size(), 0);
